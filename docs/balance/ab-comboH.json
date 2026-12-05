@@ -1,0 +1,2345 @@
+{
+ "summary": {
+  "label": "comboH",
+  "comp": "classic",
+  "matches": 60,
+  "seeds": "1000 + i*7919, i = 0..59",
+  "overrides": [
+   "TOWER.maxHp=1300",
+   "breachWaves=3",
+   "breachLasting=0.15",
+   "defenderRespawnSeconds=6",
+   "relayComebackShield=0.6",
+   "coreAttack=1",
+   "CORE.maxHp=1200",
+   "breachLasting=0.2"
+  ],
+  "westWins": 33,
+  "eastWins": 27,
+  "draws": 0,
+  "timeouts": 6,
+  "duration": {
+   "min": 311.3,
+   "p25": 598.6,
+   "median": 658.7,
+   "p75": 777.5,
+   "max": 900,
+   "mean": 669.4466666666667
+  },
+  "inTarget": 37,
+  "under8": 4,
+  "over12": 19,
+  "firstTower": {
+   "matches": 60,
+   "mean": 421.885,
+   "median": 419.6
+  },
+  "firstTowerTakerWinRate": 0.9333333333333333,
+  "firstTowerTakerWins": "56/60",
+  "bothTowersFell": 14,
+  "meanSecondsFromFirstTowerToEnd": 247.56166666666667,
+  "firstFightWinnerWinRate": 0.5217391304347826,
+  "firstFightWinnerWins": "24/46",
+  "relayCapturesPerMatch": 5.216666666666667,
+  "heroWinRates": {
+   "cairn": {
+    "games": 120,
+    "wins": 60,
+    "rate": 0.5
+   },
+   "wisp": {
+    "games": 120,
+    "wins": 60,
+    "rate": 0.5
+   },
+   "loom": {
+    "games": 120,
+    "wins": 60,
+    "rate": 0.5
+   }
+  },
+  "realSeconds": 38.726
+ },
+ "rows": [
+  {
+   "seed": 1000,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 777.5,
+   "towerDown": [
+    null,
+    438.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 438.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    11,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 667.2333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8919,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 631.4,
+   "towerDown": [
+    466.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 466.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    10,
+    13
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 214.23333333333332,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 16838,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    551.3,
+    673.4
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 551.3,
+   "secondTowerTime": 673.4,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    10,
+    15
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 365.53333333333336,
+   "coreHpAtEnd": [
+    0.7208333333333333,
+    0.20583333333333334
+   ]
+  },
+  {
+   "seed": 24757,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 694.6,
+   "towerDown": [
+    315.6,
+    302.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 302.4,
+   "secondTowerTime": 315.6,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    12,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 95.33333333333333,
+   "coreHpAtEnd": [
+    0.1125,
+    0
+   ]
+  },
+  {
+   "seed": 32676,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 659.3,
+   "towerDown": [
+    null,
+    501.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 501.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    12,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 98.83333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 40595,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 610.3,
+   "towerDown": [
+    null,
+    515.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 515.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    8,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 549.5,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 48514,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 628.1,
+   "towerDown": [
+    null,
+    352.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 352.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    9,
+    7
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 569.8666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 56433,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    797.4,
+    376.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 376.6,
+   "secondTowerTime": 797.4,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    1
+   ],
+   "kills": [
+    15,
+    9
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0.8,
+    0.44083333333333335
+   ]
+  },
+  {
+   "seed": 64352,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 603.8,
+   "towerDown": [
+    292.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 292.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    8,
+    7
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 544.0666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 72271,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 673.4,
+   "towerDown": [
+    null,
+    318.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 318.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    1
+   ],
+   "kills": [
+    6,
+    15
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 353.46666666666664,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 80190,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    null,
+    548.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 548.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    4
+   ],
+   "kills": [
+    12,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 97.56666666666666,
+   "coreHpAtEnd": [
+    1,
+    0.09916666666666667
+   ]
+  },
+  {
+   "seed": 88109,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 608.7,
+   "towerDown": [
+    null,
+    261.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 261.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    6,
+    15
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 96028,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 481.8,
+   "towerDown": [
+    null,
+    416
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 416,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    5,
+    8
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 49.3,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 103947,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 711.3,
+   "towerDown": [
+    null,
+    419.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 419.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    6,
+    10
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 689.3,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 111866,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 552,
+   "towerDown": [
+    357.3,
+    348.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 348.5,
+   "secondTowerTime": 357.3,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    0
+   ],
+   "kills": [
+    8,
+    8
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 284.6333333333333,
+   "coreHpAtEnd": [
+    0.8433333333333334,
+    0
+   ]
+  },
+  {
+   "seed": 119785,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 670.9,
+   "towerDown": [
+    421.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 421.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    3,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 272.8,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 127704,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 624.6,
+   "towerDown": [
+    262.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 262.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    7,
+    8
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 206.06666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 135623,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 519.3,
+   "towerDown": [
+    412.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 412.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    4,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 61.96666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 143542,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    439.5,
+    664.1
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 439.5,
+   "secondTowerTime": 664.1,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    5
+   ],
+   "kills": [
+    14,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 587.5333333333333,
+   "coreHpAtEnd": [
+    0.06833333333333333,
+    0.5925
+   ]
+  },
+  {
+   "seed": 151461,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 420.9,
+   "towerDown": [
+    260.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 260.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    3,
+    7
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 159380,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 644.2,
+   "towerDown": [
+    474.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 474.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    10,
+    6
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 167299,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 598.6,
+   "towerDown": [
+    459.4,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 459.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    8,
+    10
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 303.93333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 175218,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 754.5,
+   "towerDown": [
+    697.5,
+    669.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 669.6,
+   "secondTowerTime": 697.5,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    10,
+    8
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 105,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 183137,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    633.8,
+    507.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 507.9,
+   "secondTowerTime": 633.8,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    3
+   ],
+   "kills": [
+    10,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 441.1666666666667,
+   "coreHpAtEnd": [
+    0.5266666666666666,
+    0.4375
+   ]
+  },
+  {
+   "seed": 191056,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 491.5,
+   "towerDown": [
+    null,
+    281.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 281.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    8,
+    7
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 198975,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 610.8,
+   "towerDown": [
+    null,
+    393.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 393.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    1
+   ],
+   "kills": [
+    8,
+    8
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 206894,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 623.5,
+   "towerDown": [
+    338.5,
+    359.9
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 338.5,
+   "secondTowerTime": 359.9,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    6,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 214.16666666666666,
+   "coreHpAtEnd": [
+    0.16083333333333333,
+    0
+   ]
+  },
+  {
+   "seed": 214813,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 654.6,
+   "towerDown": [
+    351.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 351.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    6,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 207.93333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 222732,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 851.6,
+   "towerDown": [
+    null,
+    575.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 575.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    11,
+    16
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 434.76666666666665,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 230651,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 664.7,
+   "towerDown": [
+    null,
+    276.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 276.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    1
+   ],
+   "kills": [
+    10,
+    5
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 624.8,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 238570,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 451.4,
+   "towerDown": [
+    251.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 251.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    4
+   ],
+   "kills": [
+    4,
+    5
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 246489,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 899.6,
+   "towerDown": [
+    558.4,
+    570.5
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 558.4,
+   "secondTowerTime": 570.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    5
+   ],
+   "kills": [
+    12,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 194.73333333333332,
+   "coreHpAtEnd": [
+    0.2808333333333333,
+    0
+   ]
+  },
+  {
+   "seed": 254408,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 579,
+   "towerDown": [
+    396.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 396.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    9,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 226.46666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 262327,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 412.8,
+   "towerDown": [
+    null,
+    367.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 367.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    0
+   ],
+   "kills": [
+    4,
+    3
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 147.7,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 270246,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 498.5,
+   "towerDown": [
+    340.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 340.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    5,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 97.93333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 278165,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 632.3,
+   "towerDown": [
+    null,
+    454.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 454.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    5,
+    9
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 286084,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 636.2,
+   "towerDown": [
+    530,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 530,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    14,
+    6
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 41.93333333333333,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 294003,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 676.7,
+   "towerDown": [
+    501.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 501.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    8,
+    3
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 301922,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 311.3,
+   "towerDown": [
+    182.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 182.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    3
+   ],
+   "kills": [
+    5,
+    5
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 309841,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 599.5,
+   "towerDown": [
+    385.9,
+    574.3
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 385.9,
+   "secondTowerTime": 574.3,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    10,
+    11
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 123.13333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 317760,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 751.5,
+   "towerDown": [
+    null,
+    553.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 553.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    12,
+    16
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 137.9,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 325679,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 780.5,
+   "towerDown": [
+    378.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 378.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    8,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 35.833333333333336,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 333598,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 819.6,
+   "towerDown": [
+    null,
+    536
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 536,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    11,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 477.03333333333336,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 341517,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 739,
+   "towerDown": [
+    null,
+    609.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 609.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    1
+   ],
+   "kills": [
+    13,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 177.96666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 349436,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 596.2,
+   "towerDown": [
+    467.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 467.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    9,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 110.9,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 357355,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 814.5,
+   "towerDown": [
+    482.4,
+    707.4
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 482.4,
+   "secondTowerTime": 707.4,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    15,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 180.26666666666668,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 365274,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 571.4,
+   "towerDown": [
+    328.7,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 328.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    4
+   ],
+   "kills": [
+    6,
+    7
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 373193,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 698.9,
+   "towerDown": [
+    580.5,
+    398.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 398.5,
+   "secondTowerTime": 580.5,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    7,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 219.53333333333333,
+   "coreHpAtEnd": [
+    0.8475,
+    0
+   ]
+  },
+  {
+   "seed": 381112,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 714.5,
+   "towerDown": [
+    571.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 571.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    6,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 443.76666666666665,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 389031,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 658.7,
+   "towerDown": [
+    533,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 533,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    8,
+    6
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 396950,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 618.8,
+   "towerDown": [
+    459.7,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 459.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    8,
+    10
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 468.3666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 404869,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 740.9,
+   "towerDown": [
+    621.4,
+    655.2
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 621.4,
+   "secondTowerTime": 655.2,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    14,
+    9
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 305,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 412788,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 810.9,
+   "towerDown": [
+    null,
+    451.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 451.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    13,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 326.46666666666664,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 420707,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 788,
+   "towerDown": [
+    null,
+    400.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 400.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    9,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 95.96666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 428626,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 597.7,
+   "towerDown": [
+    380.7,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 380.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    8,
+    11
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 436545,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    null,
+    360.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 360.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    13,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 46.4,
+   "coreHpAtEnd": [
+    1,
+    0.0975
+   ]
+  },
+  {
+   "seed": 444464,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 837.3,
+   "towerDown": [
+    420,
+    450.6
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 420,
+   "secondTowerTime": 450.6,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    5
+   ],
+   "kills": [
+    15,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 108.73333333333333,
+   "coreHpAtEnd": [
+    0.5708333333333333,
+    0
+   ]
+  },
+  {
+   "seed": 452383,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 536.2,
+   "towerDown": [
+    null,
+    404.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 404.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    10,
+    6
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 165.26666666666668,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 460302,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 698.3,
+   "towerDown": [
+    426.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 426.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    8,
+    10
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ]
+  },
+  {
+   "seed": 468221,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 534.7,
+   "towerDown": [
+    null,
+    324.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 324.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    0
+   ],
+   "kills": [
+    8,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 110.76666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5597 @@
+{
+ "summary": {
+  "label": "t3c",
+  "comp": "classic",
+  "matches": 60,
+  "seeds": "1000 + i*7919, i = 0..59",
+  "overrides": [],
+  "westWins": 28,
+  "eastWins": 32,
+  "draws": 0,
+  "timeouts": 1,
+  "duration": {
+   "min": 307.1,
+   "p25": 596,
+   "median": 655.7,
+   "p75": 721.8,
+   "max": 900,
+   "mean": 636.6783333333333
+  },
+  "inTarget": 37,
+  "under8": 8,
+  "over12": 15,
+  "firstTower": {
+   "matches": 60,
+   "mean": 399.6099999999999,
+   "median": 418.6
+  },
+  "firstTowerTakerWinRate": 0.75,
+  "firstTowerTakerWins": "45/60",
+  "bothTowersFell": 25,
+  "meanSecondsFromFirstTowerToEnd": 237.06833333333316,
+  "firstFightWinnerWinRate": 0.5686274509803921,
+  "firstFightWinnerWins": "29/51",
+  "relayCapturesPerMatch": 5.016666666666667,
+  "matchesWithRebuild": 36,
+  "heroAverages": {
+   "cairn": {
+    "kills": 3.3,
+    "deaths": 6.99,
+    "damage": 21883,
+    "healing": 0
+   },
+   "wisp": {
+    "kills": 4.99,
+    "deaths": 1.68,
+    "damage": 26993,
+    "healing": 0
+   },
+   "loom": {
+    "kills": 2.93,
+    "deaths": 2.73,
+    "damage": 13875,
+    "healing": 11470
+   }
+  },
+  "heroWinRates": {
+   "cairn": {
+    "games": 120,
+    "wins": 60,
+    "rate": 0.5
+   },
+   "wisp": {
+    "games": 120,
+    "wins": 60,
+    "rate": 0.5
+   },
+   "loom": {
+    "games": 120,
+    "wins": 60,
+    "rate": 0.5
+   }
+  },
+  "realSeconds": 30.459
+ },
+ "rows": [
+  {
+   "seed": 1000,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 426,
+   "towerDown": [
+    null,
+    364.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 364.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    12,
+    4
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 235.7,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 14465,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 0,
+     "dmg": 19390,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 0,
+     "dmg": 9480,
+     "heal": 9905
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 0,
+     "d": 10,
+     "dmg": 11674,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 17678,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 9315,
+     "heal": 6694
+    }
+   ]
+  },
+  {
+   "seed": 8919,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 482.2,
+   "towerDown": [
+    421.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 421.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    8,
+    8
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 0,
+     "d": 3,
+     "dmg": 14448,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 3,
+     "dmg": 17657,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 10005,
+     "heal": 8848
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 15602,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 0,
+     "dmg": 20626,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 4,
+     "dmg": 9675,
+     "heal": 6460
+    }
+   ]
+  },
+  {
+   "seed": 16838,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 636,
+   "towerDown": [
+    533.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 533.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    11,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 362.8333333333333,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 8,
+     "dmg": 22630,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 27635,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 13695,
+     "heal": 12377
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 19274,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 29216,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 14175,
+     "heal": 12662
+    }
+   ]
+  },
+  {
+   "seed": 24757,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    464.9,
+    319
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 319,
+   "secondTowerTime": 464.9,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    21,
+    9
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 254.1,
+   "coreHpAtEnd": [
+    0.855,
+    0.067
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 34678,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 15,
+     "d": 2,
+     "dmg": 39444,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 2,
+     "dmg": 18975,
+     "heal": 17190
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 10,
+     "dmg": 30295,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 5,
+     "dmg": 39717,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 20070,
+     "heal": 14123
+    }
+   ]
+  },
+  {
+   "seed": 32676,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 782.7,
+   "towerDown": [
+    492.6,
+    658.4
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 492.6,
+   "secondTowerTime": 658.4,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    21,
+    16
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 234.03333333333333,
+   "coreHpAtEnd": [
+    0.092,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 10,
+     "dmg": 24892,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 4,
+     "dmg": 32107,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 8,
+     "d": 2,
+     "dmg": 18060,
+     "heal": 13531
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 13,
+     "dmg": 29552,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 36590,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 17325,
+     "heal": 15134
+    }
+   ]
+  },
+  {
+   "seed": 40595,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 655.7,
+   "towerDown": [
+    325.8,
+    587
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 325.8,
+   "secondTowerTime": 587,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    6,
+    13
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    0.725
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 8,
+     "dmg": 22538,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 28988,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 12735,
+     "heal": 12162
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 19058,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 0,
+     "dmg": 29122,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 13470,
+     "heal": 11444
+    }
+   ]
+  },
+  {
+   "seed": 48514,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 721.8,
+   "towerDown": [
+    451.2,
+    477.9
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 451.2,
+   "secondTowerTime": 477.9,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    17,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 404.23333333333335,
+   "coreHpAtEnd": [
+    0.77,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 9,
+     "dmg": 22111,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 12,
+     "d": 3,
+     "dmg": 33689,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 15810,
+     "heal": 13414
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 8,
+     "dmg": 24168,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 9,
+     "d": 6,
+     "dmg": 27746,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 17835,
+     "heal": 13937
+    }
+   ]
+  },
+  {
+   "seed": 56433,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 463.6,
+   "towerDown": [
+    null,
+    401.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 401.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    10,
+    5
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 108.56666666666666,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 14395,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 1,
+     "dmg": 18748,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 10890,
+     "heal": 6830
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 14344,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 18921,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 4,
+     "dmg": 9015,
+     "heal": 8518
+    }
+   ]
+  },
+  {
+   "seed": 64352,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 582.1,
+   "towerDown": [
+    499.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 499.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    7,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 457,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 11,
+     "dmg": 20980,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 0,
+     "dmg": 23246,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 12990,
+     "heal": 8956
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 18334,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 24254,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 0,
+     "dmg": 12780,
+     "heal": 12047
+    }
+   ]
+  },
+  {
+   "seed": 72271,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 656.7,
+   "towerDown": [
+    534.5,
+    437.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 437.5,
+   "secondTowerTime": 534.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    1
+   ],
+   "kills": [
+    9,
+    21
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 172.83333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 12,
+     "dmg": 24000,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 26366,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 14265,
+     "heal": 10428
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 26744,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 12,
+     "d": 0,
+     "dmg": 27459,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 14190,
+     "heal": 13397
+    }
+   ]
+  },
+  {
+   "seed": 80190,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 648.1,
+   "towerDown": [
+    521.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 521.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    10,
+    13
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 98.3,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 8,
+     "dmg": 22378,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 4,
+     "dmg": 27422,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 1,
+     "dmg": 15120,
+     "heal": 10641
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 25147,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 26149,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 14100,
+     "heal": 13183
+    }
+   ]
+  },
+  {
+   "seed": 88109,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 401.4,
+   "towerDown": [
+    null,
+    350.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 350.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    8,
+    5
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 222.03333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 0,
+     "d": 2,
+     "dmg": 11874,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 0,
+     "dmg": 18863,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 8325,
+     "heal": 8277
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 4,
+     "dmg": 13769,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 16781,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 3,
+     "dmg": 7425,
+     "heal": 6977
+    }
+   ]
+  },
+  {
+   "seed": 96028,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 633.3,
+   "towerDown": [
+    541,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 541,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    10,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 481.96666666666664,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 23586,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 28159,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 14130,
+     "heal": 11906
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 7,
+     "dmg": 22982,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 25816,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 13860,
+     "heal": 14018
+    }
+   ]
+  },
+  {
+   "seed": 103947,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 623.6,
+   "towerDown": [
+    null,
+    361.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 361.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    1
+   ],
+   "kills": [
+    12,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 456.6,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 9,
+     "dmg": 21512,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 24948,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 13275,
+     "heal": 10902
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 6,
+     "dmg": 25350,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 1,
+     "dmg": 23860,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 5,
+     "dmg": 13575,
+     "heal": 11118
+    }
+   ]
+  },
+  {
+   "seed": 111866,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 765.6,
+   "towerDown": [
+    null,
+    530.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 530.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    21,
+    17
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 106.43333333333334,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 9,
+     "d": 12,
+     "dmg": 28378,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 1,
+     "dmg": 30094,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 14790,
+     "heal": 11681
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 11,
+     "dmg": 32122,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 10,
+     "d": 4,
+     "dmg": 32499,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 6,
+     "dmg": 18450,
+     "heal": 13102
+    }
+   ]
+  },
+  {
+   "seed": 119785,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 677.7,
+   "towerDown": [
+    157.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 157.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    14,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 98.26666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 5,
+     "dmg": 26248,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 3,
+     "dmg": 28654,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 3,
+     "dmg": 14910,
+     "heal": 12106
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 10,
+     "dmg": 20369,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 30005,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 14445,
+     "heal": 11611
+    }
+   ]
+  },
+  {
+   "seed": 127704,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 637.3,
+   "towerDown": [
+    436.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 436.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    11,
+    9
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 331.03333333333336,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 6,
+     "dmg": 20959,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 26729,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 14895,
+     "heal": 13738
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 20307,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 26423,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 14220,
+     "heal": 12625
+    }
+   ]
+  },
+  {
+   "seed": 135623,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 384.7,
+   "towerDown": [
+    null,
+    321.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 321.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    5,
+    3
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 320.76666666666665,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 10650,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 1,
+     "dmg": 16667,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 0,
+     "dmg": 8370,
+     "heal": 8281
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 12190,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 1,
+     "d": 1,
+     "dmg": 14735,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 0,
+     "dmg": 6630,
+     "heal": 6227
+    }
+   ]
+  },
+  {
+   "seed": 143542,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 880.5,
+   "towerDown": [
+    296.7,
+    499.9
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 296.7,
+   "secondTowerTime": 499.9,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    4
+   ],
+   "kills": [
+    16,
+    16
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 316.1666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.025
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 32727,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 3,
+     "dmg": 38218,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 20175,
+     "heal": 14807
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 12,
+     "dmg": 30477,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 3,
+     "dmg": 38863,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 19170,
+     "heal": 17086
+    }
+   ]
+  },
+  {
+   "seed": 151461,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 617.3,
+   "towerDown": [
+    485.8,
+    138.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 138.9,
+   "secondTowerTime": 485.8,
+   "firstTowerTakerWon": false,
+   "relay": [
+    0,
+    5
+   ],
+   "kills": [
+    11,
+    10
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    0.77
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 9,
+     "dmg": 24326,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 0,
+     "dmg": 24660,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 1,
+     "dmg": 12945,
+     "heal": 11459
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 8,
+     "dmg": 18766,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 25189,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 13545,
+     "heal": 10864
+    }
+   ]
+  },
+  {
+   "seed": 159380,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 394.3,
+   "towerDown": [
+    null,
+    186.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 186.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    5,
+    6
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 64.76666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 12737,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 1,
+     "d": 3,
+     "dmg": 16302,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 9210,
+     "heal": 6953
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 12064,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 0,
+     "d": 3,
+     "dmg": 16956,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 8265,
+     "heal": 7200
+    }
+   ]
+  },
+  {
+   "seed": 167299,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 560.2,
+   "towerDown": [
+    null,
+    428.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 428.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    16,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 132.26666666666668,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 17736,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 0,
+     "dmg": 23121,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 10785,
+     "heal": 8615
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 12,
+     "dmg": 18332,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 24841,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 2,
+     "dmg": 12165,
+     "heal": 8395
+    }
+   ]
+  },
+  {
+   "seed": 175218,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 670.9,
+   "towerDown": [
+    497.1,
+    347.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 347.8,
+   "secondTowerTime": 497.1,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    11,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 142.53333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 23416,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 27225,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 15225,
+     "heal": 11777
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 23213,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 3,
+     "dmg": 28397,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 0,
+     "dmg": 15360,
+     "heal": 12129
+    }
+   ]
+  },
+  {
+   "seed": 183137,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 644.3,
+   "towerDown": [
+    234.7,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 234.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    6,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 96.86666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 8,
+     "dmg": 20132,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 29494,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 14415,
+     "heal": 9618
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 21882,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 0,
+     "dmg": 25004,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 0,
+     "dmg": 12390,
+     "heal": 12239
+    }
+   ]
+  },
+  {
+   "seed": 191056,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 494.9,
+   "towerDown": [
+    null,
+    449.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 449.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    4,
+    9
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 232.93333333333334,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 4,
+     "dmg": 17332,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 18955,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 3,
+     "dmg": 10365,
+     "heal": 9985
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 16554,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 0,
+     "dmg": 20165,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 0,
+     "dmg": 11505,
+     "heal": 8476
+    }
+   ]
+  },
+  {
+   "seed": 198975,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 674.2,
+   "towerDown": [
+    302.7,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 302.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    9,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 591.8333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 11,
+     "dmg": 24066,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 26736,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 0,
+     "dmg": 16875,
+     "heal": 13156
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 6,
+     "dmg": 22821,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 0,
+     "dmg": 29105,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 14565,
+     "heal": 11746
+    }
+   ]
+  },
+  {
+   "seed": 206894,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 503.6,
+   "towerDown": [
+    null,
+    406.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 406.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    10,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 282.93333333333334,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 16132,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 0,
+     "dmg": 19098,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 10905,
+     "heal": 9145
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 13714,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 22632,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 5,
+     "dmg": 11925,
+     "heal": 6305
+    }
+   ]
+  },
+  {
+   "seed": 214813,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 639.6,
+   "towerDown": [
+    null,
+    301.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 301.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    9,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 96.23333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 19239,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 27788,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 14970,
+     "heal": 10172
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 23258,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 24228,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 13230,
+     "heal": 12822
+    }
+   ]
+  },
+  {
+   "seed": 222732,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 727.5,
+   "towerDown": [
+    428.3,
+    575.1
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 428.3,
+   "secondTowerTime": 575.1,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    17,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 510.93333333333334,
+   "coreHpAtEnd": [
+    0.152,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 9,
+     "dmg": 24767,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 0,
+     "dmg": 30482,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 15300,
+     "heal": 13056
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 9,
+     "dmg": 31082,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 30617,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 5,
+     "dmg": 16350,
+     "heal": 12398
+    }
+   ]
+  },
+  {
+   "seed": 230651,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 776.1,
+   "towerDown": [
+    375.8,
+    506.7
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 375.8,
+   "secondTowerTime": 506.7,
+   "firstTowerTakerWon": false,
+   "relay": [
+    5,
+    2
+   ],
+   "kills": [
+    16,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 119.93333333333334,
+   "coreHpAtEnd": [
+    0.555,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 6,
+     "dmg": 26884,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 36693,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 17520,
+     "heal": 14989
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 10,
+     "dmg": 27360,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 38536,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 5,
+     "dmg": 16905,
+     "heal": 16089
+    }
+   ]
+  },
+  {
+   "seed": 238570,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 619.3,
+   "towerDown": [
+    445.3,
+    564.4
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 445.3,
+   "secondTowerTime": 564.4,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    10,
+    11
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 108.86666666666666,
+   "coreHpAtEnd": [
+    0.815,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 23039,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 4,
+     "dmg": 25994,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 13470,
+     "heal": 13121
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 2,
+     "dmg": 18826,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 26044,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 12420,
+     "heal": 12799
+    }
+   ]
+  },
+  {
+   "seed": 246489,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 834.3,
+   "towerDown": [
+    772.8,
+    457.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 457.4,
+   "secondTowerTime": 772.8,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    4
+   ],
+   "kills": [
+    18,
+    20
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 101.13333333333334,
+   "coreHpAtEnd": [
+    0,
+    0.96
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 12,
+     "dmg": 32914,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 14,
+     "d": 3,
+     "dmg": 36683,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 18915,
+     "heal": 14772
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 13,
+     "dmg": 33018,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 9,
+     "d": 1,
+     "dmg": 37121,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 17070,
+     "heal": 17063
+    }
+   ]
+  },
+  {
+   "seed": 254408,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 674.8,
+   "towerDown": [
+    null,
+    281.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 281.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    8,
+    13
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 10,
+     "dmg": 20382,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 27773,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 1,
+     "dmg": 15270,
+     "heal": 12326
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 24062,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 28204,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 14415,
+     "heal": 11867
+    }
+   ]
+  },
+  {
+   "seed": 262327,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 735.7,
+   "towerDown": [
+    405.3,
+    607.6
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 405.3,
+   "secondTowerTime": 607.6,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    16,
+    11
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 68.03333333333333,
+   "coreHpAtEnd": [
+    0.332,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 7,
+     "dmg": 23192,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 0,
+     "dmg": 32090,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 17280,
+     "heal": 14132
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 10,
+     "dmg": 24393,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 36284,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 16350,
+     "heal": 12723
+    }
+   ]
+  },
+  {
+   "seed": 270246,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 774.4,
+   "towerDown": [
+    342.8,
+    456.1
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 342.8,
+   "secondTowerTime": 456.1,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    15,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 75.26666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.53
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 9,
+     "dmg": 27028,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 1,
+     "dmg": 37174,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 16695,
+     "heal": 15959
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 8,
+     "d": 7,
+     "dmg": 27566,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 36270,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 2,
+     "dmg": 16335,
+     "heal": 15201
+    }
+   ]
+  },
+  {
+   "seed": 278165,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 568.2,
+   "towerDown": [
+    null,
+    479.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 479.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    9,
+    5
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 16411,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 25710,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 0,
+     "dmg": 12555,
+     "heal": 10384
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 6,
+     "dmg": 18072,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 1,
+     "d": 0,
+     "dmg": 23494,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 11325,
+     "heal": 9288
+    }
+   ]
+  },
+  {
+   "seed": 286084,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 679,
+   "towerDown": [
+    null,
+    605.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 605.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    17,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 203.8,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 9,
+     "dmg": 28422,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 1,
+     "dmg": 27970,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 9,
+     "d": 1,
+     "dmg": 15255,
+     "heal": 13414
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 11,
+     "dmg": 23856,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 27408,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 14280,
+     "heal": 13832
+    }
+   ]
+  },
+  {
+   "seed": 294003,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 629.9,
+   "towerDown": [
+    null,
+    396.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 396.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    9,
+    9
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 64.1,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 9,
+     "dmg": 18486,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 0,
+     "dmg": 25648,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 0,
+     "dmg": 14790,
+     "heal": 11634
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 5,
+     "dmg": 21906,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 0,
+     "dmg": 26417,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 4,
+     "dmg": 12600,
+     "heal": 12024
+    }
+   ]
+  },
+  {
+   "seed": 301922,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 335.9,
+   "towerDown": [
+    257.6,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 257.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    4,
+    7
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 320,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 7836,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 13963,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 0,
+     "dmg": 6990,
+     "heal": 5782
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 9166,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 15103,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 0,
+     "dmg": 7695,
+     "heal": 6530
+    }
+   ]
+  },
+  {
+   "seed": 309841,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 324.4,
+   "towerDown": [
+    null,
+    233.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 233.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    5,
+    2
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 10684,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 0,
+     "dmg": 12885,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 0,
+     "dmg": 6465,
+     "heal": 5480
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 3,
+     "dmg": 9154,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 0,
+     "d": 0,
+     "dmg": 12693,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 2,
+     "dmg": 6705,
+     "heal": 7843
+    }
+   ]
+  },
+  {
+   "seed": 317760,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 639.2,
+   "towerDown": [
+    548.6,
+    445.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 445.8,
+   "secondTowerTime": 548.6,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    18,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 91.8,
+   "coreHpAtEnd": [
+    0,
+    0.445
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 8,
+     "d": 10,
+     "dmg": 25644,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 0,
+     "dmg": 27415,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 0,
+     "dmg": 13800,
+     "heal": 11228
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 9,
+     "dmg": 21810,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 26294,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 13995,
+     "heal": 11233
+    }
+   ]
+  },
+  {
+   "seed": 325679,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 796.1,
+   "towerDown": [
+    446.6,
+    642.3
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 446.6,
+   "secondTowerTime": 642.3,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    13,
+    10
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 129.93333333333334,
+   "coreHpAtEnd": [
+    0,
+    0.46
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 28612,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 32495,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 2,
+     "dmg": 17160,
+     "heal": 13147
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 8,
+     "dmg": 27204,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 33196,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 4,
+     "dmg": 15630,
+     "heal": 12456
+    }
+   ]
+  },
+  {
+   "seed": 333598,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 771.9,
+   "towerDown": [
+    null,
+    432.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 432.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    12,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 145.36666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 25858,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 3,
+     "dmg": 33448,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 6,
+     "dmg": 16005,
+     "heal": 15757
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 7,
+     "dmg": 31186,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 32287,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 17745,
+     "heal": 14627
+    }
+   ]
+  },
+  {
+   "seed": 341517,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 555.9,
+   "towerDown": [
+    500.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 500.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    4
+   ],
+   "kills": [
+    11,
+    8
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 19034,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 0,
+     "dmg": 23387,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 11235,
+     "heal": 9415
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 7,
+     "dmg": 16688,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 22085,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 11490,
+     "heal": 9875
+    }
+   ]
+  },
+  {
+   "seed": 349436,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 688.3,
+   "towerDown": [
+    406.4,
+    506.5
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 406.4,
+   "secondTowerTime": 506.5,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    10,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 400.6666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.339
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 9,
+     "dmg": 20270,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 30558,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 16185,
+     "heal": 12952
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 8,
+     "dmg": 24746,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 0,
+     "dmg": 33605,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 14730,
+     "heal": 11030
+    }
+   ]
+  },
+  {
+   "seed": 357355,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 736.5,
+   "towerDown": [
+    646.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 646.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    11,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 308.96666666666664,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 26696,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 28667,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 15405,
+     "heal": 12859
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 7,
+     "dmg": 30627,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 28309,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 3,
+     "dmg": 15210,
+     "heal": 11041
+    }
+   ]
+  },
+  {
+   "seed": 365274,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 596,
+   "towerDown": [
+    533.8,
+    418.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 418.6,
+   "secondTowerTime": 533.8,
+   "firstTowerTakerWon": false,
+   "relay": [
+    0,
+    4
+   ],
+   "kills": [
+    11,
+    4
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 453.26666666666665,
+   "coreHpAtEnd": [
+    0,
+    0.565
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 21162,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 0,
+     "dmg": 24352,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 13605,
+     "heal": 10655
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 7,
+     "dmg": 21378,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 24573,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 2,
+     "dmg": 11985,
+     "heal": 11020
+    }
+   ]
+  },
+  {
+   "seed": 373193,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 619.6,
+   "towerDown": [
+    535.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 535.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    12,
+    9
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 117.26666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 19233,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 25563,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 14205,
+     "heal": 8640
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 9,
+     "dmg": 18691,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 23044,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 13170,
+     "heal": 9046
+    }
+   ]
+  },
+  {
+   "seed": 381112,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 668.3,
+   "towerDown": [
+    374,
+    598.4
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 374,
+   "secondTowerTime": 598.4,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    15,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 243.9,
+   "coreHpAtEnd": [
+    0.97,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 7,
+     "d": 4,
+     "dmg": 20544,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 28599,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 6,
+     "dmg": 14955,
+     "heal": 10678
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 9,
+     "dmg": 19555,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 1,
+     "dmg": 28259,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 5,
+     "dmg": 15420,
+     "heal": 9765
+    }
+   ]
+  },
+  {
+   "seed": 389031,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 709.2,
+   "towerDown": [
+    571.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 571.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    10,
+    13
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 0,
+     "d": 12,
+     "dmg": 27032,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 0,
+     "dmg": 29597,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 15120,
+     "heal": 12489
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 8,
+     "dmg": 24628,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 31398,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 1,
+     "dmg": 15150,
+     "heal": 11875
+    }
+   ]
+  },
+  {
+   "seed": 396950,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 655,
+   "towerDown": [
+    579.9,
+    372.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 372.1,
+   "secondTowerTime": 579.9,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    10,
+    10
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 104.03333333333333,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 5,
+     "dmg": 24949,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 26396,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 4,
+     "dmg": 14070,
+     "heal": 14319
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 23568,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 28062,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 14625,
+     "heal": 13616
+    }
+   ]
+  },
+  {
+   "seed": 404869,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 677.4,
+   "towerDown": [
+    361.1,
+    519.6
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 361.1,
+   "secondTowerTime": 519.6,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    14,
+    11
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 449.6666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 25595,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 27507,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 15195,
+     "heal": 13092
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 10,
+     "dmg": 23060,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 30415,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 15375,
+     "heal": 13191
+    }
+   ]
+  },
+  {
+   "seed": 412788,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 635.8,
+   "towerDown": [
+    576.8,
+    357.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 357.8,
+   "secondTowerTime": 576.8,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    15,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 109.33333333333333,
+   "coreHpAtEnd": [
+    0,
+    0.11
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 6,
+     "dmg": 25914,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 25930,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 0,
+     "dmg": 13965,
+     "heal": 14371
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 27565,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 27584,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 5,
+     "dmg": 14175,
+     "heal": 13017
+    }
+   ]
+  },
+  {
+   "seed": 420707,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 709,
+   "towerDown": [
+    614.5,
+    501.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 501.4,
+   "secondTowerTime": 614.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    14,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 131.53333333333333,
+   "coreHpAtEnd": [
+    0,
+    0.42
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 10,
+     "dmg": 27026,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 2,
+     "dmg": 30114,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 5,
+     "dmg": 15315,
+     "heal": 10446
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 11,
+     "dmg": 23116,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 29037,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 1,
+     "dmg": 15255,
+     "heal": 12405
+    }
+   ]
+  },
+  {
+   "seed": 428626,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 761.9,
+   "towerDown": [
+    467.1,
+    487
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 467.1,
+   "secondTowerTime": 487,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    14,
+    24
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 75.36666666666666,
+   "coreHpAtEnd": [
+    0,
+    0.265
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 10,
+     "dmg": 28482,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 5,
+     "dmg": 35882,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 9,
+     "dmg": 17655,
+     "heal": 10410
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 9,
+     "dmg": 25280,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 10,
+     "d": 2,
+     "dmg": 30495,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 8,
+     "d": 3,
+     "dmg": 16410,
+     "heal": 12010
+    }
+   ]
+  },
+  {
+   "seed": 436545,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 666.8,
+   "towerDown": [
+    420.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 420.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    12,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 78.63333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 7,
+     "dmg": 20742,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 28002,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 14925,
+     "heal": 10714
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 10,
+     "dmg": 22035,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 0,
+     "dmg": 30308,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 14475,
+     "heal": 11875
+    }
+   ]
+  },
+  {
+   "seed": 444464,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 657.9,
+   "towerDown": [
+    434.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 434.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    13,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 261.26666666666665,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 8,
+     "dmg": 23356,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 24994,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 15105,
+     "heal": 12272
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 9,
+     "dmg": 18504,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 25691,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 13485,
+     "heal": 8676
+    }
+   ]
+  },
+  {
+   "seed": 452383,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 695.8,
+   "towerDown": [
+    null,
+    522.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 522.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    8,
+    11
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 18172,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 27851,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 4,
+     "dmg": 15360,
+     "heal": 12080
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 0,
+     "d": 4,
+     "dmg": 24040,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 1,
+     "dmg": 28770,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 16275,
+     "heal": 11375
+    }
+   ]
+  },
+  {
+   "seed": 460302,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 307.1,
+   "towerDown": [
+    null,
+    240.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 240.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    1
+   ],
+   "kills": [
+    4,
+    8
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 165.83333333333334,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 5,
+     "dmg": 8195,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 0,
+     "d": 1,
+     "dmg": 12675,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 6195,
+     "heal": 5859
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 9744,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 0,
+     "dmg": 11900,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 6525,
+     "heal": 4673
+    }
+   ]
+  },
+  {
+   "seed": 468221,
+   "west": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "east": [
+    "cairn",
+    "wisp",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 815.2,
+   "towerDown": [
+    251.9,
+    479.9
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 251.9,
+   "secondTowerTime": 479.9,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    4
+   ],
+   "kills": [
+    12,
+    15
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 645.7666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.187
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 11,
+     "dmg": 28882,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 1,
+     "dmg": 38166,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 16860,
+     "heal": 16855
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 9,
+     "dmg": 27694,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 9,
+     "d": 1,
+     "dmg": 37595,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 19365,
+     "heal": 15228
+    }
+   ]
+  }
+ ]
+}

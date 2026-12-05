@@ -1,0 +1,11139 @@
+{
+ "summary": {
+  "label": "t6b-roles120",
+  "comp": "roles",
+  "matches": 120,
+  "seeds": "1000 + i*7919, i = 0..119",
+  "overrides": [],
+  "westWins": 59,
+  "eastWins": 58,
+  "draws": 3,
+  "timeouts": 7,
+  "duration": {
+   "min": 244.2,
+   "p25": 576.8,
+   "median": 676.8,
+   "p75": 775.5,
+   "max": 900,
+   "mean": 658.8699999999998
+  },
+  "inTarget": 53,
+  "under8": 21,
+  "over12": 46,
+  "firstTower": {
+   "matches": 119,
+   "mean": 404.23949579831947,
+   "median": 381.6
+  },
+  "firstTowerTakerWinRate": 0.7692307692307693,
+  "firstTowerTakerWins": "90/117",
+  "bothTowersFell": 38,
+  "meanSecondsFromFirstTowerToEnd": 252.6042016806723,
+  "firstFightWinnerWinRate": 0.4473684210526316,
+  "firstFightWinnerWins": "51/114",
+  "relayCapturesPerMatch": 5.125,
+  "matchesWithRebuild": 79,
+  "heroAverages": {
+   "loom": {
+    "kills": 3.52,
+    "deaths": 4.46,
+    "damage": 14857,
+    "healing": 12172
+   },
+   "cairn": {
+    "kills": 4.67,
+    "deaths": 7.66,
+    "damage": 20545,
+    "healing": 0
+   },
+   "tessel": {
+    "kills": 6.8,
+    "deaths": 3.71,
+    "damage": 25309,
+    "healing": 0
+   },
+   "harrow": {
+    "kills": 4.17,
+    "deaths": 8.62,
+    "damage": 18517,
+    "healing": 0
+   },
+   "wisp": {
+    "kills": 6.11,
+    "deaths": 3.04,
+    "damage": 23930,
+    "healing": 0
+   }
+  },
+  "heroWinRates": {
+   "loom": {
+    "games": 158,
+    "wins": 90,
+    "rate": 0.57
+   },
+   "cairn": {
+    "games": 108,
+    "wins": 67,
+    "rate": 0.62
+   },
+   "tessel": {
+    "games": 166,
+    "wins": 66,
+    "rate": 0.398
+   },
+   "harrow": {
+    "games": 132,
+    "wins": 50,
+    "rate": 0.379
+   },
+   "wisp": {
+    "games": 156,
+    "wins": 78,
+    "rate": 0.5
+   }
+  },
+  "realSeconds": 52.56
+ },
+ "rows": [
+  {
+   "seed": 1000,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": -1,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    382,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 382,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": null,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    19,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 180.36666666666667,
+   "coreHpAtEnd": [
+    1,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 9,
+     "d": 4,
+     "dmg": 21047,
+     "heal": 15959
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 8,
+     "dmg": 31524,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 37400,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 18795,
+     "heal": 15786
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 13,
+     "dmg": 26766,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 38315,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 8919,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 461.3,
+   "towerDown": [
+    266.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 266.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    16,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 213.06666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 8,
+     "d": 2,
+     "dmg": 16811,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 12454,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 18172,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 20739,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 7,
+     "dmg": 11089,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 8640,
+     "heal": 8424
+    }
+   ]
+  },
+  {
+   "seed": 16838,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": -1,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    413.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 413.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": null,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    22,
+    16
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 588.6333333333333,
+   "coreHpAtEnd": [
+    1,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 2,
+     "dmg": 41155,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 11,
+     "dmg": 21748,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 7,
+     "d": 3,
+     "dmg": 21570,
+     "heal": 13975
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 6,
+     "dmg": 18555,
+     "heal": 13975
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 12,
+     "dmg": 31562,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 33787,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 24757,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 786.8,
+   "towerDown": [
+    430.5,
+    665.2
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 430.5,
+   "secondTowerTime": 665.2,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    16,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 128.56666666666666,
+   "coreHpAtEnd": [
+    0,
+    0.97
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 2,
+     "dmg": 34613,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 8,
+     "dmg": 29491,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 17760,
+     "heal": 13693
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 5,
+     "dmg": 15942,
+     "heal": 11879
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 23960,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 31822,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 32676,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 626.4,
+   "towerDown": [
+    null,
+    386.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 386.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    6,
+    0
+   ],
+   "kills": [
+    17,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 173.83333333333334,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 24856,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 9,
+     "dmg": 15128,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 13605,
+     "heal": 10391
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 22776,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 7,
+     "d": 9,
+     "dmg": 15817,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 5,
+     "dmg": 23427,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 40595,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 642.7,
+   "towerDown": [
+    527.3,
+    318.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 318.6,
+   "secondTowerTime": 527.3,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    10,
+    11
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 344.2,
+   "coreHpAtEnd": [
+    0,
+    0.54
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 3,
+     "dmg": 11333,
+     "heal": 13138
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 6,
+     "dmg": 24811,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 2,
+     "dmg": 21818,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 14565,
+     "heal": 9872
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 7,
+     "dmg": 22034,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 25490,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 48514,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 757.7,
+   "towerDown": [
+    687.7,
+    441.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 441.3,
+   "secondTowerTime": 687.7,
+   "firstTowerTakerWon": false,
+   "relay": [
+    0,
+    6
+   ],
+   "kills": [
+    14,
+    23
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 319.46666666666664,
+   "coreHpAtEnd": [
+    0,
+    0.895
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 8,
+     "dmg": 14955,
+     "heal": 13795
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 11,
+     "dmg": 22299,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 4,
+     "dmg": 31335,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 16575,
+     "heal": 12304
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 5,
+     "dmg": 23175,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 26713,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 56433,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 679.1,
+   "towerDown": [
+    401.4,
+    512.8
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 401.4,
+   "secondTowerTime": 512.8,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    26,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 312,
+   "coreHpAtEnd": [
+    0.956,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 13,
+     "d": 5,
+     "dmg": 28283,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 8,
+     "dmg": 15891,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 8,
+     "d": 4,
+     "dmg": 25191,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 10,
+     "d": 10,
+     "dmg": 23632,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 9,
+     "dmg": 19581,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 27801,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 64352,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 858.2,
+   "towerDown": [
+    779.6,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 779.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    6
+   ],
+   "kills": [
+    13,
+    23
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 84.43333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 19155,
+     "heal": 15009
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 14,
+     "dmg": 24935,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 32414,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 11,
+     "d": 2,
+     "dmg": 32901,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 8,
+     "d": 5,
+     "dmg": 26141,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 18155,
+     "heal": 16924
+    }
+   ]
+  },
+  {
+   "seed": 72271,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 502.7,
+   "towerDown": [
+    238.5,
+    483.8
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 238.5,
+   "secondTowerTime": 483.8,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    12,
+    20
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 145.46666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.895
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 6,
+     "dmg": 19688,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 7,
+     "dmg": 11547,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 16388,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 7,
+     "dmg": 17433,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 5,
+     "dmg": 14753,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 0,
+     "dmg": 20106,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 80190,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 745.7,
+   "towerDown": [
+    null,
+    431.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 431.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    1
+   ],
+   "kills": [
+    19,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 151.7,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 2,
+     "dmg": 29582,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 6,
+     "dmg": 23580,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 15260,
+     "heal": 12526
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 30692,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 10,
+     "dmg": 19186,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 5,
+     "dmg": 17117,
+     "heal": 11511
+    }
+   ]
+  },
+  {
+   "seed": 88109,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 467.1,
+   "towerDown": [
+    255.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 255.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    9,
+    10
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 131.06666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 17829,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 8,
+     "dmg": 11603,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 1,
+     "dmg": 17000,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 19243,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 13561,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 10005,
+     "heal": 8817
+    }
+   ]
+  },
+  {
+   "seed": 96028,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 384.7,
+   "towerDown": [
+    162.4,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 162.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    12,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 102.13333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 12525,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 12486,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 12703,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 3,
+     "dmg": 7065,
+     "heal": 5829
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 0,
+     "d": 5,
+     "dmg": 7172,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 15451,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 103947,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 576.7,
+   "towerDown": [
+    300,
+    445.2
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 300,
+   "secondTowerTime": 445.2,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    14,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 95.73333333333333,
+   "coreHpAtEnd": [
+    0.895,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 11790,
+     "heal": 11330
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 10,
+     "dmg": 18352,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 4,
+     "dmg": 23749,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 0,
+     "dmg": 21280,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 13,
+     "dmg": 18266,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 1,
+     "dmg": 20655,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 111866,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 628.8,
+   "towerDown": [
+    392.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 392.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    14,
+    20
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 165.9,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 22980,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 9,
+     "dmg": 17405,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 23602,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 5,
+     "dmg": 14009,
+     "heal": 10911
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 18389,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 10,
+     "d": 3,
+     "dmg": 24296,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 119785,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 466.8,
+   "towerDown": [
+    202.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 202.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    4
+   ],
+   "kills": [
+    9,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 97.26666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 17546,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 1,
+     "d": 9,
+     "dmg": 13206,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 0,
+     "dmg": 16371,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 9600,
+     "heal": 6889
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 11504,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 19988,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 127704,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 707.6,
+   "towerDown": [
+    489.7,
+    606.3
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 489.7,
+   "secondTowerTime": 606.3,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    26,
+    17
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 242.06666666666666,
+   "coreHpAtEnd": [
+    0.9,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 28127,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 7,
+     "d": 10,
+     "dmg": 16828,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 15,
+     "d": 4,
+     "dmg": 25611,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 11,
+     "d": 10,
+     "dmg": 27544,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 19271,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 9,
+     "dmg": 15555,
+     "heal": 9736
+    }
+   ]
+  },
+  {
+   "seed": 135623,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 818.6,
+   "towerDown": [
+    748.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 748.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    12,
+    19
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 131.9,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 7,
+     "dmg": 32442,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 5,
+     "dmg": 23839,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 7,
+     "dmg": 16980,
+     "heal": 12598
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 16017,
+     "heal": 14685
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 22340,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 29002,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 143542,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 885.3,
+   "towerDown": [
+    381.6,
+    658.8
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 381.6,
+   "secondTowerTime": 658.8,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    6
+   ],
+   "kills": [
+    21,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 72.93333333333334,
+   "coreHpAtEnd": [
+    0,
+    0.108
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 36110,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 10,
+     "dmg": 25446,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 8,
+     "d": 5,
+     "dmg": 31197,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 6,
+     "dmg": 19401,
+     "heal": 17867
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 10,
+     "dmg": 32125,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 5,
+     "dmg": 35534,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 151461,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 770.6,
+   "towerDown": [
+    337.2,
+    469
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 337.2,
+   "secondTowerTime": 469,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    28,
+    22
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 34.766666666666666,
+   "coreHpAtEnd": [
+    0.41,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 15680,
+     "heal": 14412
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 8,
+     "d": 10,
+     "dmg": 23275,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 15,
+     "d": 5,
+     "dmg": 32189,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 10,
+     "dmg": 28443,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 6,
+     "d": 14,
+     "dmg": 23664,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 4,
+     "dmg": 32561,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 159380,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 616.5,
+   "towerDown": [
+    null,
+    347.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 347.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    16,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 302.1333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 11970,
+     "heal": 9674
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 21834,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 2,
+     "dmg": 25208,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 13905,
+     "heal": 9569
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 9,
+     "dmg": 20500,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 24920,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 167299,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 441.9,
+   "towerDown": [
+    null,
+    385.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 385.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    8,
+    7
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 102.46666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 1,
+     "dmg": 9075,
+     "heal": 6390
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 15355,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 16715,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 15176,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 6,
+     "dmg": 10477,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 1,
+     "d": 1,
+     "dmg": 14238,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 175218,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 827.1,
+   "towerDown": [
+    null,
+    443.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 443.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    6,
+    0
+   ],
+   "kills": [
+    23,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 77.66666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 30411,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 8,
+     "d": 6,
+     "dmg": 25012,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 8,
+     "d": 5,
+     "dmg": 17610,
+     "heal": 15042
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 31666,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 14,
+     "dmg": 22668,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 4,
+     "d": 5,
+     "dmg": 34123,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 183137,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 723.7,
+   "towerDown": [
+    622.5,
+    281.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 281.6,
+   "secondTowerTime": 622.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    11,
+    21
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 170.66666666666666,
+   "coreHpAtEnd": [
+    0,
+    0.827
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 10,
+     "dmg": 14505,
+     "heal": 12515
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 8,
+     "dmg": 21115,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 32587,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 25070,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 8,
+     "d": 3,
+     "dmg": 23119,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 14687,
+     "heal": 16176
+    }
+   ]
+  },
+  {
+   "seed": 191056,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 713.2,
+   "towerDown": [
+    null,
+    513.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 513.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    17,
+    13
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 208.9,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 13572,
+     "heal": 10958
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 7,
+     "d": 8,
+     "dmg": 21080,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 1,
+     "dmg": 25199,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 7,
+     "dmg": 15822,
+     "heal": 10020
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 7,
+     "d": 7,
+     "dmg": 24934,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 25395,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 198975,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 659.9,
+   "towerDown": [
+    563.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 563.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    14,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 130.23333333333332,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 24007,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 10,
+     "dmg": 18738,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 13187,
+     "heal": 11846
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 25445,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 10,
+     "d": 7,
+     "dmg": 18210,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 14145,
+     "heal": 13664
+    }
+   ]
+  },
+  {
+   "seed": 206894,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 826.8,
+   "towerDown": [
+    159,
+    647.4
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 159,
+   "secondTowerTime": 647.4,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    25,
+    15
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 88.4,
+   "coreHpAtEnd": [
+    0.806,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 18390,
+     "heal": 15274
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 15,
+     "d": 9,
+     "dmg": 29612,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 31615,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 4,
+     "dmg": 20355,
+     "heal": 15642
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 16,
+     "dmg": 27748,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 5,
+     "dmg": 34684,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 214813,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 554.8,
+   "towerDown": [
+    251,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 251,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    5
+   ],
+   "kills": [
+    10,
+    13
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 124.8,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 21659,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 2,
+     "d": 9,
+     "dmg": 14027,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 23383,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 2,
+     "dmg": 22032,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 13006,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 11405,
+     "heal": 9431
+    }
+   ]
+  },
+  {
+   "seed": 222732,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 637.9,
+   "towerDown": [
+    448,
+    553.6
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 448,
+   "secondTowerTime": 553.6,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    20,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 130.33333333333334,
+   "coreHpAtEnd": [
+    0.731,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 12,
+     "d": 4,
+     "dmg": 24464,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 22411,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 8,
+     "dmg": 12240,
+     "heal": 9549
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 21783,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 11,
+     "dmg": 16412,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 22094,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 230651,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 560.8,
+   "towerDown": [
+    422.3,
+    221.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 221.3,
+   "secondTowerTime": 422.3,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    14,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 95,
+   "coreHpAtEnd": [
+    0.895,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 21152,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 12,
+     "dmg": 11742,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 2,
+     "dmg": 22094,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 3,
+     "dmg": 20989,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 7,
+     "dmg": 14266,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 4,
+     "dmg": 19726,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 238570,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 643.7,
+   "towerDown": [
+    580.3,
+    258.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 258.3,
+   "secondTowerTime": 580.3,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    21,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 160.53333333333333,
+   "coreHpAtEnd": [
+    0,
+    0.895
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 23567,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 14,
+     "dmg": 22516,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 3,
+     "dmg": 23267,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 4,
+     "dmg": 26927,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 9,
+     "dmg": 21908,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 8,
+     "dmg": 16155,
+     "heal": 12787
+    }
+   ]
+  },
+  {
+   "seed": 246489,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 630.2,
+   "towerDown": [
+    null,
+    252
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 252,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    0
+   ],
+   "kills": [
+    13,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 45.96666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 26528,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 16713,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 12615,
+     "heal": 9473
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 6,
+     "dmg": 13875,
+     "heal": 11664
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 5,
+     "dmg": 18703,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 24588,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 254408,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 591.8,
+   "towerDown": [
+    null,
+    320.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 320.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    16,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 141.86666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 13200,
+     "heal": 10761
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 17835,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 25400,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 22638,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 11,
+     "dmg": 16353,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 23403,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 262327,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 676.1,
+   "towerDown": [
+    449.2,
+    567.7
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 449.2,
+   "secondTowerTime": 567.7,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    11,
+    8
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 368.8333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 12699,
+     "heal": 11776
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 6,
+     "dmg": 18833,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 25823,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 26160,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 19895,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 5,
+     "dmg": 14640,
+     "heal": 13081
+    }
+   ]
+  },
+  {
+   "seed": 270246,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 786.1,
+   "towerDown": [
+    507,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 507,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    22,
+    23
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 63.2,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 12,
+     "d": 2,
+     "dmg": 29689,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 15,
+     "dmg": 22078,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 30388,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 4,
+     "dmg": 30713,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 13,
+     "dmg": 25775,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 5,
+     "dmg": 16305,
+     "heal": 11421
+    }
+   ]
+  },
+  {
+   "seed": 278165,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 777.5,
+   "towerDown": [
+    null,
+    317.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 317.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    14,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 101.6,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 1,
+     "dmg": 31586,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 9,
+     "dmg": 22991,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 16980,
+     "heal": 12044
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 17490,
+     "heal": 17547
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 1,
+     "d": 6,
+     "dmg": 27983,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 30127,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 286084,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 507.7,
+   "towerDown": [
+    248.6,
+    443.7
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 248.6,
+   "secondTowerTime": 443.7,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    16,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 71.13333333333334,
+   "coreHpAtEnd": [
+    0.263,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 4,
+     "dmg": 18371,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 8,
+     "dmg": 13828,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 5,
+     "dmg": 17284,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 19629,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 4,
+     "dmg": 10281,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 8,
+     "dmg": 17573,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 294003,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 638.8,
+   "towerDown": [
+    453.4,
+    311.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 311.7,
+   "secondTowerTime": 453.4,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    1
+   ],
+   "kills": [
+    20,
+    21
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 166.73333333333332,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 11,
+     "d": 3,
+     "dmg": 20662,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 12,
+     "dmg": 16775,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 6,
+     "dmg": 23876,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 11,
+     "d": 3,
+     "dmg": 27794,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 9,
+     "dmg": 17933,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 8,
+     "dmg": 24316,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 301922,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 819.2,
+   "towerDown": [
+    403.2,
+    375.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 375.5,
+   "secondTowerTime": 403.2,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    4
+   ],
+   "kills": [
+    14,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 392.73333333333335,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 32125,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 34046,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 19070,
+     "heal": 15864
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 14295,
+     "heal": 16019
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 8,
+     "dmg": 22533,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 30703,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 309841,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 599,
+   "towerDown": [
+    null,
+    295.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 295.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    1
+   ],
+   "kills": [
+    21,
+    22
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 92.43333333333334,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 5,
+     "dmg": 22324,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 13,
+     "dmg": 13836,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 10,
+     "d": 4,
+     "dmg": 23524,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 4,
+     "dmg": 22265,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 10,
+     "d": 9,
+     "dmg": 17647,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 8,
+     "dmg": 21900,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 317760,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 450.7,
+   "towerDown": [
+    null,
+    361.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 361.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    20,
+    11
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 113.16666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 10,
+     "d": 1,
+     "dmg": 16003,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 6,
+     "dmg": 9697,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 17814,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 13798,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 13082,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 15605,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 325679,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 659.7,
+   "towerDown": [
+    null,
+    296.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 296.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    14,
+    16
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 20.4,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 5,
+     "dmg": 26206,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 16139,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 14505,
+     "heal": 12580
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 3,
+     "dmg": 22042,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 10,
+     "dmg": 19996,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 25297,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 333598,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 698.7,
+   "towerDown": [
+    620.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 620.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    10,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 223.93333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 28905,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 8,
+     "dmg": 17645,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 6,
+     "dmg": 15420,
+     "heal": 11797
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 14630,
+     "heal": 13846
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 5,
+     "dmg": 20469,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 9,
+     "d": 1,
+     "dmg": 27632,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 341517,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 567.1,
+   "towerDown": [
+    500.2,
+    262.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 262.4,
+   "secondTowerTime": 500.2,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    13,
+    16
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 80.06666666666666,
+   "coreHpAtEnd": [
+    0.876,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 24101,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 7,
+     "dmg": 9999,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 7,
+     "dmg": 11706,
+     "heal": 8146
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 19121,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 7,
+     "dmg": 16850,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 7,
+     "d": 3,
+     "dmg": 19673,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 349436,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 836.9,
+   "towerDown": [
+    740.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 740.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    5
+   ],
+   "kills": [
+    20,
+    21
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 87.1,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 31352,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 12,
+     "d": 9,
+     "dmg": 32354,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 5,
+     "dmg": 18048,
+     "heal": 12961
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 18075,
+     "heal": 16951
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 17,
+     "dmg": 23020,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 12,
+     "d": 0,
+     "dmg": 33903,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 357355,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 613,
+   "towerDown": [
+    null,
+    444.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 444.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    24,
+    18
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 44.333333333333336,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 4,
+     "dmg": 21285,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 2,
+     "d": 7,
+     "dmg": 13589,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 13,
+     "d": 7,
+     "dmg": 24911,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 21268,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 1,
+     "d": 13,
+     "dmg": 13109,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 6,
+     "dmg": 22016,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 365274,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 739.8,
+   "towerDown": [
+    634.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 634.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    16,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 138.33333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 16245,
+     "heal": 12590
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 9,
+     "dmg": 24658,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 8,
+     "d": 3,
+     "dmg": 28679,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 16275,
+     "heal": 11737
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 9,
+     "dmg": 22551,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 5,
+     "dmg": 26456,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 373193,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 657.6,
+   "towerDown": [
+    578,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 578,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    9,
+    20
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 141.66666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 7,
+     "dmg": 13083,
+     "heal": 11647
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 18784,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 24759,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 13665,
+     "heal": 11416
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 8,
+     "d": 6,
+     "dmg": 21060,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 24086,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 381112,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 734.4,
+   "towerDown": [
+    554.6,
+    517.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 517.4,
+   "secondTowerTime": 554.6,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    12,
+    8
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 14892,
+     "heal": 14779
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 22640,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 0,
+     "dmg": 30714,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 16935,
+     "heal": 14337
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 21117,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 0,
+     "d": 3,
+     "dmg": 30281,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 389031,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 811,
+   "towerDown": [
+    null,
+    710.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 710.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    25,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 184.7,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 12,
+     "d": 3,
+     "dmg": 27577,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 8,
+     "d": 6,
+     "dmg": 23395,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 17343,
+     "heal": 17578
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 9,
+     "dmg": 18675,
+     "heal": 13075
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 13,
+     "dmg": 21935,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 7,
+     "d": 3,
+     "dmg": 34124,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 396950,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 465.1,
+   "towerDown": [
+    null,
+    188.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 188.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    0
+   ],
+   "kills": [
+    13,
+    17
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 101.46666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 7,
+     "dmg": 9600,
+     "heal": 7735
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 8,
+     "dmg": 12108,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 2,
+     "dmg": 21603,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 0,
+     "dmg": 20373,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 10,
+     "dmg": 14512,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 3,
+     "dmg": 18484,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 404869,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 610.9,
+   "towerDown": [
+    525.7,
+    296.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 296.7,
+   "secondTowerTime": 525.7,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    16,
+    16
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 63.166666666666664,
+   "coreHpAtEnd": [
+    0,
+    0.807
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 22998,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 7,
+     "dmg": 12020,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 5,
+     "dmg": 25703,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 19993,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 1,
+     "d": 7,
+     "dmg": 15691,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 22789,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 412788,
+   "west": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 370.3,
+   "towerDown": [
+    null,
+    274.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 274.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    7,
+    5
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 347.4,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 14620,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 13682,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 0,
+     "dmg": 7230,
+     "heal": 6984
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 4,
+     "dmg": 8070,
+     "heal": 7061
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 1,
+     "dmg": 11608,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 13406,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 420707,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 609,
+   "towerDown": [
+    null,
+    531.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 531.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    13,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 134.8,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 11924,
+     "heal": 12020
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 21669,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 23278,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 12135,
+     "heal": 11700
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 5,
+     "dmg": 20970,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 22573,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 428626,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 775.5,
+   "towerDown": [
+    319.8,
+    637.5
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 319.8,
+   "secondTowerTime": 637.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    5,
+    1
+   ],
+   "kills": [
+    25,
+    17
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 172.83333333333334,
+   "coreHpAtEnd": [
+    0.686,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 3,
+     "dmg": 29128,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 13,
+     "d": 8,
+     "dmg": 21938,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 15300,
+     "heal": 12306
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 7,
+     "dmg": 32067,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 6,
+     "d": 13,
+     "dmg": 25830,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 15570,
+     "heal": 10280
+    }
+   ]
+  },
+  {
+   "seed": 436545,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 874.5,
+   "towerDown": [
+    799.4,
+    486.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 486.5,
+   "secondTowerTime": 799.4,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    4
+   ],
+   "kills": [
+    18,
+    33
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 212.06666666666666,
+   "coreHpAtEnd": [
+    0,
+    0.408
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 11,
+     "dmg": 18585,
+     "heal": 13361
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 12,
+     "dmg": 30248,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 11,
+     "d": 10,
+     "dmg": 35342,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 3,
+     "dmg": 33820,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 11,
+     "dmg": 27232,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 16,
+     "d": 4,
+     "dmg": 34459,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 444464,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 662.1,
+   "towerDown": [
+    null,
+    578.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 578.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    14,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 173.1,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 6,
+     "dmg": 13020,
+     "heal": 12114
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 19804,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 0,
+     "dmg": 24831,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 6,
+     "dmg": 14880,
+     "heal": 9857
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 7,
+     "dmg": 17292,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 29009,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 452383,
+   "west": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 516.4,
+   "towerDown": [
+    null,
+    361.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 361.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    11,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 52.7,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 2,
+     "dmg": 19460,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 4,
+     "dmg": 15473,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 10395,
+     "heal": 7943
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 12495,
+     "heal": 8120
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 13633,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 2,
+     "dmg": 20859,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 460302,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 664,
+   "towerDown": [
+    381.6,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 381.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    18,
+    23
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 180.06666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 7,
+     "d": 5,
+     "dmg": 25771,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 15,
+     "dmg": 20636,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 26006,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 3,
+     "dmg": 26637,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 10,
+     "dmg": 20460,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 8,
+     "d": 5,
+     "dmg": 15405,
+     "heal": 12001
+    }
+   ]
+  },
+  {
+   "seed": 468221,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 369.4,
+   "towerDown": [
+    null,
+    308.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 308.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    3,
+    6
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 7335,
+     "heal": 6517
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 1,
+     "d": 4,
+     "dmg": 7541,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 1,
+     "d": 0,
+     "dmg": 14548,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 0,
+     "dmg": 12362,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 8958,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 1,
+     "d": 0,
+     "dmg": 11039,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 476140,
+   "west": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 689.5,
+   "towerDown": [
+    null,
+    348.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 348.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    12,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 350.9,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 25199,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 8,
+     "dmg": 22766,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 1,
+     "dmg": 13245,
+     "heal": 11981
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 2,
+     "dmg": 26438,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 9,
+     "dmg": 24966,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 1,
+     "dmg": 16050,
+     "heal": 9265
+    }
+   ]
+  },
+  {
+   "seed": 484059,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 807.5,
+   "towerDown": [
+    613.3,
+    386.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 386.1,
+   "secondTowerTime": 613.3,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    27,
+    18
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 101.4,
+   "coreHpAtEnd": [
+    0,
+    0.085
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 5,
+     "dmg": 30194,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 8,
+     "d": 9,
+     "dmg": 25114,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 4,
+     "dmg": 27209,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 7,
+     "dmg": 35135,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 10,
+     "dmg": 22417,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 10,
+     "dmg": 17760,
+     "heal": 15267
+    }
+   ]
+  },
+  {
+   "seed": 491978,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 577.3,
+   "towerDown": [
+    419.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 419.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    14,
+    20
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 140.36666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 21602,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 10,
+     "dmg": 15873,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 4,
+     "dmg": 19378,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 11625,
+     "heal": 10184
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 8,
+     "dmg": 19079,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 10,
+     "d": 2,
+     "dmg": 22335,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 499897,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 758.5,
+   "towerDown": [
+    619,
+    570.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 570.8,
+   "secondTowerTime": 619,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    29,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 67.16666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 3,
+     "dmg": 27294,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 9,
+     "d": 7,
+     "dmg": 23493,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 2,
+     "dmg": 26745,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 16890,
+     "heal": 11588
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 13,
+     "dmg": 18249,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 9,
+     "dmg": 32220,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 507816,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 344.5,
+   "towerDown": [
+    150.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 150.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    2
+   ],
+   "kills": [
+    11,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 63.1,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 2,
+     "dmg": 12537,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 6,
+     "dmg": 9464,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 1,
+     "d": 4,
+     "dmg": 11319,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 13571,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 8756,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 11663,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 515735,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 431.5,
+   "towerDown": [
+    143.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 143.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    18,
+    9
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 44.43333333333333,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 3,
+     "dmg": 14713,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 15171,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 1,
+     "dmg": 16729,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 17470,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 8,
+     "dmg": 12267,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 7,
+     "dmg": 8025,
+     "heal": 7369
+    }
+   ]
+  },
+  {
+   "seed": 523654,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 759.4,
+   "towerDown": [
+    null,
+    692.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 692.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    17,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 220.06666666666666,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 17430,
+     "heal": 10676
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 8,
+     "d": 14,
+     "dmg": 18041,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 29956,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 5,
+     "dmg": 14925,
+     "heal": 12659
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 6,
+     "d": 10,
+     "dmg": 19943,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 10,
+     "d": 2,
+     "dmg": 30394,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 531573,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 838.9,
+   "towerDown": [
+    554.3,
+    265.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 265.1,
+   "secondTowerTime": 554.3,
+   "firstTowerTakerWon": false,
+   "relay": [
+    0,
+    7
+   ],
+   "kills": [
+    25,
+    21
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 90.46666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.064
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 7,
+     "d": 5,
+     "dmg": 18405,
+     "heal": 19429
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 8,
+     "d": 11,
+     "dmg": 27388,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 5,
+     "dmg": 34970,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 5,
+     "dmg": 32617,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 6,
+     "d": 14,
+     "dmg": 20782,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 6,
+     "dmg": 29260,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 539492,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 709.3,
+   "towerDown": [
+    307.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 307.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    6
+   ],
+   "kills": [
+    25,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 185.86666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 10,
+     "d": 3,
+     "dmg": 29464,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 24580,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 3,
+     "dmg": 28014,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 10,
+     "dmg": 14685,
+     "heal": 11797
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 11,
+     "dmg": 14978,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 29244,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 547411,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    null,
+    876.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 876.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    2
+   ],
+   "kills": [
+    16,
+    22
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 45.3,
+   "coreHpAtEnd": [
+    1,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 20280,
+     "heal": 14002
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 8,
+     "d": 17,
+     "dmg": 26569,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 2,
+     "dmg": 36488,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 18450,
+     "heal": 14926
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 9,
+     "d": 10,
+     "dmg": 30944,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 11,
+     "d": 4,
+     "dmg": 32834,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 555330,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 297.6,
+   "towerDown": [
+    null,
+    259
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 259,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    2
+   ],
+   "kills": [
+    12,
+    9
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 47.3,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 3,
+     "dmg": 9987,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 6300,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 9706,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 9416,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 0,
+     "d": 4,
+     "dmg": 5588,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 9261,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 563249,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 737.5,
+   "towerDown": [
+    null,
+    551.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 551.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    25,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 77.23333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 1,
+     "dmg": 28578,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 13,
+     "d": 8,
+     "dmg": 27558,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 16680,
+     "heal": 16304
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 7,
+     "dmg": 16440,
+     "heal": 11632
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 16,
+     "dmg": 29640,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 2,
+     "dmg": 30931,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 571168,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 576.8,
+   "towerDown": [
+    269.3,
+    388.6
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 269.3,
+   "secondTowerTime": 388.6,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    25,
+    18
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 88.56666666666666,
+   "coreHpAtEnd": [
+    0,
+    0.895
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 10,
+     "d": 5,
+     "dmg": 19296,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 10,
+     "dmg": 16038,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 11,
+     "d": 3,
+     "dmg": 24002,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 20820,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 13,
+     "dmg": 14358,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 7,
+     "dmg": 22945,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 579087,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 736.1,
+   "towerDown": [
+    483.2,
+    592
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 483.2,
+   "secondTowerTime": 592,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    20,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 100.16666666666667,
+   "coreHpAtEnd": [
+    0.776,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 26715,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 8,
+     "dmg": 18873,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 2,
+     "dmg": 26444,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 5,
+     "dmg": 31347,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 8,
+     "dmg": 18552,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 7,
+     "dmg": 15788,
+     "heal": 11650
+    }
+   ]
+  },
+  {
+   "seed": 587006,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 615.8,
+   "towerDown": [
+    496.7,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 496.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    9,
+    8
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 290.8,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 25340,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 18192,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 12347,
+     "heal": 10939
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 12324,
+     "heal": 10856
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 15201,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 25325,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 594925,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 774.2,
+   "towerDown": [
+    574.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 574.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    7,
+    20
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 103.16666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 4,
+     "dmg": 19050,
+     "heal": 13022
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 2,
+     "d": 13,
+     "dmg": 22521,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 32869,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 8,
+     "d": 1,
+     "dmg": 14979,
+     "heal": 13840
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 24146,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 2,
+     "dmg": 27517,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 602844,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 244.2,
+   "towerDown": [
+    212.4,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 212.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    2
+   ],
+   "kills": [
+    7,
+    2
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 37.96666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 0,
+     "dmg": 8146,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 6870,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 0,
+     "d": 1,
+     "dmg": 7451,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 1,
+     "d": 1,
+     "dmg": 9701,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 0,
+     "d": 3,
+     "dmg": 5070,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 3,
+     "dmg": 5835,
+     "heal": 3821
+    }
+   ]
+  },
+  {
+   "seed": 610763,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 777.6,
+   "towerDown": [
+    null,
+    669.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 669.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    6,
+    0
+   ],
+   "kills": [
+    24,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 66.76666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 7,
+     "d": 3,
+     "dmg": 17595,
+     "heal": 15312
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 10,
+     "d": 5,
+     "dmg": 25323,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 28871,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 2,
+     "d": 9,
+     "dmg": 29228,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 9,
+     "dmg": 26621,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 16515,
+     "heal": 13812
+    }
+   ]
+  },
+  {
+   "seed": 618682,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 447.1,
+   "towerDown": [
+    351.4,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 351.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    3
+   ],
+   "kills": [
+    11,
+    10
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 35.833333333333336,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 15360,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 10387,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 16022,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 16462,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 9440,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 9014,
+     "heal": 6583
+    }
+   ]
+  },
+  {
+   "seed": 626601,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 756.1,
+   "towerDown": [
+    343.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 343.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    12,
+    26
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 39.7,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 8,
+     "dmg": 16605,
+     "heal": 12625
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 14,
+     "dmg": 18494,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 32056,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 14,
+     "d": 3,
+     "dmg": 27585,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 6,
+     "dmg": 19077,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 3,
+     "dmg": 27709,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 634520,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 818,
+   "towerDown": [
+    720.4,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 720.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    5,
+    2
+   ],
+   "kills": [
+    11,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 527.4666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 17730,
+     "heal": 16088
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 7,
+     "d": 7,
+     "dmg": 29656,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 2,
+     "d": 0,
+     "dmg": 33463,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 18885,
+     "heal": 16836
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 8,
+     "dmg": 29361,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 7,
+     "d": 2,
+     "dmg": 32385,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 642439,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 734.3,
+   "towerDown": [
+    null,
+    593.3
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 593.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    18,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 160.16666666666666,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 0,
+     "dmg": 15804,
+     "heal": 12276
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 11,
+     "dmg": 20508,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 11,
+     "d": 1,
+     "dmg": 27932,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 13607,
+     "heal": 13852
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 22443,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 27715,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 650358,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 845.9,
+   "towerDown": [
+    474,
+    777.6
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 474,
+   "secondTowerTime": 777.6,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    3
+   ],
+   "kills": [
+    27,
+    15
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 125.63333333333334,
+   "coreHpAtEnd": [
+    0.577,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 7,
+     "d": 4,
+     "dmg": 19322,
+     "heal": 15507
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 7,
+     "d": 7,
+     "dmg": 25943,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 11,
+     "d": 4,
+     "dmg": 29861,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 30529,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 1,
+     "d": 17,
+     "dmg": 27216,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 6,
+     "dmg": 32721,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 658277,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 837.6,
+   "towerDown": [
+    null,
+    383.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 383.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    25,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 69.96666666666667,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 1,
+     "dmg": 28954,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 7,
+     "d": 11,
+     "dmg": 26561,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 2,
+     "dmg": 30025,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 8,
+     "dmg": 32398,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 9,
+     "dmg": 20514,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 18930,
+     "heal": 12863
+    }
+   ]
+  },
+  {
+   "seed": 666196,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 340.7,
+   "towerDown": [
+    null,
+    292.5
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 292.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    0
+   ],
+   "kills": [
+    13,
+    9
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 191.73333333333332,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 5,
+     "dmg": 7278,
+     "heal": 4741
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 3,
+     "dmg": 12100,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 1,
+     "dmg": 12593,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 4,
+     "dmg": 10148,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 9596,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 10922,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 674115,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 600,
+   "towerDown": [
+    434.4,
+    520.9
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 434.4,
+   "secondTowerTime": 520.9,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    20,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 106.73333333333333,
+   "coreHpAtEnd": [
+    0.45,
+    0
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 4,
+     "dmg": 23506,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 5,
+     "d": 7,
+     "dmg": 17731,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 7,
+     "dmg": 18993,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 10,
+     "d": 8,
+     "dmg": 22370,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 0,
+     "d": 10,
+     "dmg": 11438,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 2,
+     "dmg": 23059,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 682034,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 557.1,
+   "towerDown": [
+    null,
+    339.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 339.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    10,
+    7
+   ],
+   "firstFightTeam": -1,
+   "firstFightTime": null,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 21268,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 17705,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 10740,
+     "heal": 8483
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 11145,
+     "heal": 10698
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 6,
+     "dmg": 16581,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 19932,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 689953,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 873.6,
+   "towerDown": [
+    816.6,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 816.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    5
+   ],
+   "kills": [
+    23,
+    22
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 68.56666666666666,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 17970,
+     "heal": 14982
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 12,
+     "dmg": 25267,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 15,
+     "d": 6,
+     "dmg": 31107,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 8,
+     "dmg": 18660,
+     "heal": 15724
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 7,
+     "d": 7,
+     "dmg": 25570,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 11,
+     "d": 8,
+     "dmg": 32567,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 697872,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 838.2,
+   "towerDown": [
+    480,
+    473.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 473.4,
+   "secondTowerTime": 480,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    4
+   ],
+   "kills": [
+    31,
+    23
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 65.4,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 11,
+     "d": 3,
+     "dmg": 36011,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 16,
+     "dmg": 21925,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 15,
+     "d": 4,
+     "dmg": 33677,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 14,
+     "d": 6,
+     "dmg": 32890,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 2,
+     "d": 11,
+     "dmg": 26001,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 14,
+     "dmg": 18182,
+     "heal": 14205
+    }
+   ]
+  },
+  {
+   "seed": 705791,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 764.2,
+   "towerDown": [
+    null,
+    610.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 610.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    18,
+    22
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 69.86666666666666,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 7,
+     "d": 1,
+     "dmg": 34881,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 14,
+     "dmg": 21820,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 7,
+     "d": 7,
+     "dmg": 16035,
+     "heal": 15180
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 3,
+     "dmg": 31324,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 12,
+     "dmg": 27462,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 9,
+     "d": 3,
+     "dmg": 17033,
+     "heal": 14765
+    }
+   ]
+  },
+  {
+   "seed": 713710,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 795.7,
+   "towerDown": [
+    null,
+    395.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 395.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    13,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 128.16666666666666,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 15525,
+     "heal": 14706
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 10,
+     "dmg": 25967,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 4,
+     "dmg": 31548,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 0,
+     "d": 4,
+     "dmg": 17160,
+     "heal": 11861
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 6,
+     "dmg": 25885,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 14,
+     "d": 3,
+     "dmg": 33855,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 721629,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 455.3,
+   "towerDown": [
+    null,
+    213.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 213.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    13,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 138.6,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 7,
+     "dmg": 8745,
+     "heal": 6816
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 7,
+     "dmg": 12924,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 4,
+     "dmg": 18747,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 18010,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 7,
+     "dmg": 13494,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 2,
+     "dmg": 17135,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 729548,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": -1,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    null,
+    null
+   ],
+   "firstTowerTeam": -1,
+   "firstTowerTime": null,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": null,
+   "relay": [
+    2,
+    4
+   ],
+   "kills": [
+    22,
+    15
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 373.6,
+   "coreHpAtEnd": [
+    1,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 5,
+     "dmg": 34789,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 8,
+     "d": 8,
+     "dmg": 27497,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 8,
+     "d": 2,
+     "dmg": 19751,
+     "heal": 14082
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 4,
+     "d": 8,
+     "dmg": 36455,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 10,
+     "dmg": 26611,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 20250,
+     "heal": 15229
+    }
+   ]
+  },
+  {
+   "seed": 737467,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 297.9,
+   "towerDown": [
+    214.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 214.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    2
+   ],
+   "kills": [
+    6,
+    7
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 74.63333333333334,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 9965,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 6671,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 10536,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 6570,
+     "heal": 5278
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 3,
+     "dmg": 8406,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 11347,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 745386,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    null,
+    370.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 370.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    14,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 77.66666666666667,
+   "coreHpAtEnd": [
+    1,
+    0.895
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 5,
+     "dmg": 19380,
+     "heal": 16269
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 8,
+     "dmg": 30185,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 11,
+     "d": 6,
+     "dmg": 36536,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 6,
+     "dmg": 20040,
+     "heal": 16971
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 6,
+     "dmg": 34916,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 8,
+     "d": 2,
+     "dmg": 39402,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 753305,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 676.8,
+   "towerDown": [
+    315.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 315.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    19,
+    20
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 71.5,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 24235,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 14,
+     "dmg": 22802,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 8,
+     "d": 4,
+     "dmg": 26140,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 7,
+     "d": 6,
+     "dmg": 15105,
+     "heal": 11631
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 5,
+     "d": 11,
+     "dmg": 18819,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 2,
+     "dmg": 29144,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 761224,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 668.4,
+   "towerDown": [
+    459.3,
+    285.8
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 285.8,
+   "secondTowerTime": 459.3,
+   "firstTowerTakerWon": false,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    11,
+    17
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 196.3,
+   "coreHpAtEnd": [
+    0,
+    0.79
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 22371,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 1,
+     "d": 12,
+     "dmg": 18492,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 3,
+     "dmg": 24131,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 14985,
+     "heal": 10717
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 3,
+     "d": 5,
+     "dmg": 19561,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 11,
+     "d": 4,
+     "dmg": 26710,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 769143,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 682.5,
+   "towerDown": [
+    434.8,
+    471.3
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 434.8,
+   "secondTowerTime": 471.3,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    13,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 226.1,
+   "coreHpAtEnd": [
+    0,
+    0.706
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 3,
+     "d": 4,
+     "dmg": 24246,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 8,
+     "d": 7,
+     "dmg": 18277,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 7,
+     "dmg": 15045,
+     "heal": 13802
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 0,
+     "dmg": 23854,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 8,
+     "d": 8,
+     "dmg": 19380,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 5,
+     "dmg": 27492,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 777062,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 858.9,
+   "towerDown": [
+    null,
+    781.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 781.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    20,
+    11
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 473.5,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 2,
+     "dmg": 32551,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 6,
+     "dmg": 22427,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 18108,
+     "heal": 15509
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 32736,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 11,
+     "dmg": 25612,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 6,
+     "dmg": 18443,
+     "heal": 14829
+    }
+   ]
+  },
+  {
+   "seed": 784981,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 294.6,
+   "towerDown": [
+    null,
+    213.6
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 213.6,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    0
+   ],
+   "kills": [
+    4,
+    9
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 73.33333333333333,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 0,
+     "dmg": 14429,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 2,
+     "d": 6,
+     "dmg": 5730,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 0,
+     "d": 3,
+     "dmg": 5610,
+     "heal": 5514
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 1,
+     "dmg": 10031,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 1,
+     "d": 2,
+     "dmg": 9330,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 3,
+     "d": 1,
+     "dmg": 9903,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 792900,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 772.8,
+   "towerDown": [
+    628,
+    432.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 432.2,
+   "secondTowerTime": 628,
+   "firstTowerTakerWon": false,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    24,
+    23
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 197.36666666666667,
+   "coreHpAtEnd": [
+    0,
+    0.094
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 7,
+     "d": 5,
+     "dmg": 18060,
+     "heal": 13867
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 12,
+     "dmg": 19758,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 11,
+     "d": 6,
+     "dmg": 30522,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 11,
+     "d": 5,
+     "dmg": 28530,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 14,
+     "dmg": 20186,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 5,
+     "dmg": 31272,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 800819,
+   "west": [
+    "loom",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 577.9,
+   "towerDown": [
+    null,
+    300.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 300.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    3
+   ],
+   "kills": [
+    19,
+    13
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 253.06666666666666,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 4,
+     "dmg": 13005,
+     "heal": 10699
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 17785,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 2,
+     "dmg": 22735,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 20418,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 10,
+     "dmg": 14547,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 5,
+     "dmg": 21909,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 808738,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    738.5,
+    496.2
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 496.2,
+   "secondTowerTime": 738.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    6
+   ],
+   "kills": [
+    20,
+    41
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 63.43333333333333,
+   "coreHpAtEnd": [
+    0.227,
+    1
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 11,
+     "dmg": 20355,
+     "heal": 15563
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 6,
+     "d": 22,
+     "dmg": 35363,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 9,
+     "d": 8,
+     "dmg": 37676,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 21,
+     "d": 3,
+     "dmg": 37750,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 16,
+     "dmg": 27758,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 14,
+     "d": 1,
+     "dmg": 33283,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 816657,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 537.6,
+   "towerDown": [
+    361.1,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 361.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    4
+   ],
+   "kills": [
+    10,
+    15
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 189.96666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 3,
+     "dmg": 21712,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 8,
+     "dmg": 13565,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 20348,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 22655,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 15877,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 10020,
+     "heal": 10148
+    }
+   ]
+  },
+  {
+   "seed": 824576,
+   "west": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 672.3,
+   "towerDown": [
+    null,
+    307.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 307.7,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    13,
+    14
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 68.8,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 6,
+     "d": 1,
+     "dmg": 23069,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 8,
+     "dmg": 22592,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 3,
+     "d": 5,
+     "dmg": 14490,
+     "heal": 11320
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 8,
+     "d": 1,
+     "dmg": 30230,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 2,
+     "d": 9,
+     "dmg": 19834,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 14595,
+     "heal": 12080
+    }
+   ]
+  },
+  {
+   "seed": 832495,
+   "west": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 588.8,
+   "towerDown": [
+    402.3,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 402.3,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    4
+   ],
+   "kills": [
+    16,
+    13
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 53.03333333333333,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 1,
+     "dmg": 23053,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 10,
+     "dmg": 19318,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 23461,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 3,
+     "d": 2,
+     "dmg": 23678,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 10,
+     "dmg": 16400,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 6,
+     "d": 4,
+     "dmg": 11502,
+     "heal": 13891
+    }
+   ]
+  },
+  {
+   "seed": 840414,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 452.5,
+   "towerDown": [
+    389.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 389.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    1
+   ],
+   "kills": [
+    5,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 95.8,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 17051,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 0,
+     "d": 5,
+     "dmg": 12260,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 3,
+     "dmg": 9113,
+     "heal": 7904
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 9990,
+     "heal": 9445
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 3,
+     "dmg": 14817,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 0,
+     "dmg": 19011,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 848333,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 311.2,
+   "towerDown": [
+    null,
+    260.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 260.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    1
+   ],
+   "kills": [
+    5,
+    6
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 45.833333333333336,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 1,
+     "d": 2,
+     "dmg": 6570,
+     "heal": 5132
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 0,
+     "d": 3,
+     "dmg": 7191,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 13349,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 9785,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 0,
+     "d": 1,
+     "dmg": 8196,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 1,
+     "dmg": 10652,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 856252,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "duration": 900,
+   "towerDown": [
+    null,
+    852.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 852.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    21,
+    8
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 289.76666666666665,
+   "coreHpAtEnd": [
+    1,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 11,
+     "d": 4,
+     "dmg": 32766,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 3,
+     "dmg": 26721,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 5,
+     "d": 1,
+     "dmg": 18636,
+     "heal": 16005
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 3,
+     "d": 4,
+     "dmg": 20658,
+     "heal": 16633
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 9,
+     "dmg": 25730,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 0,
+     "d": 8,
+     "dmg": 34142,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 864171,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 711.3,
+   "towerDown": [
+    429.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 429.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    5
+   ],
+   "kills": [
+    17,
+    19
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 114.7,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 4,
+     "dmg": 28465,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 9,
+     "d": 11,
+     "dmg": 19427,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 27554,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 4,
+     "dmg": 25375,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 6,
+     "d": 9,
+     "dmg": 17532,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 8,
+     "d": 4,
+     "dmg": 15075,
+     "heal": 11139
+    }
+   ]
+  },
+  {
+   "seed": 872090,
+   "west": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 719.6,
+   "towerDown": [
+    268.6,
+    450.2
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 268.6,
+   "secondTowerTime": 450.2,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    3
+   ],
+   "kills": [
+    27,
+    25
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 147.8,
+   "coreHpAtEnd": [
+    0,
+    0.443
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 10,
+     "d": 5,
+     "dmg": 29530,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 13,
+     "dmg": 20827,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 14,
+     "d": 7,
+     "dmg": 28646,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 11,
+     "d": 8,
+     "dmg": 29129,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 5,
+     "d": 11,
+     "dmg": 13728,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 9,
+     "d": 8,
+     "dmg": 25000,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 880009,
+   "west": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 695.7,
+   "towerDown": [
+    null,
+    588.1
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 588.1,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    2
+   ],
+   "kills": [
+    12,
+    13
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 548.6,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 5,
+     "d": 2,
+     "dmg": 26878,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 22778,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 15090,
+     "heal": 12224
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 16380,
+     "heal": 13221
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 7,
+     "d": 7,
+     "dmg": 23982,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 28497,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 887928,
+   "west": [
+    "tessel",
+    "cairn",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "tessel"
+   ],
+   "winner": 0,
+   "reason": "core",
+   "duration": 469.7,
+   "towerDown": [
+    null,
+    239.4
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 239.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    3,
+    1
+   ],
+   "kills": [
+    15,
+    14
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 263.46666666666664,
+   "coreHpAtEnd": [
+    1,
+    0
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 5,
+     "d": 4,
+     "dmg": 17829,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 4,
+     "d": 10,
+     "dmg": 11802,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 6,
+     "d": 0,
+     "dmg": 18677,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 5,
+     "d": 3,
+     "dmg": 17250,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 3,
+     "d": 7,
+     "dmg": 12178,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 5,
+     "d": 5,
+     "dmg": 14237,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 895847,
+   "west": [
+    "tessel",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 671.7,
+   "towerDown": [
+    571.8,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 571.8,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    0,
+    5
+   ],
+   "kills": [
+    10,
+    12
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 67.26666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 2,
+     "d": 2,
+     "dmg": 25576,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 5,
+     "dmg": 20124,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 5,
+     "dmg": 14670,
+     "heal": 11927
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 1,
+     "d": 3,
+     "dmg": 13173,
+     "heal": 11213
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 6,
+     "dmg": 23352,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 24523,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 903766,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 615.1,
+   "towerDown": [
+    509.5,
+    178.9
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 178.9,
+   "secondTowerTime": 509.5,
+   "firstTowerTakerWon": false,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    12,
+    18
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 317.56666666666666,
+   "coreHpAtEnd": [
+    0,
+    0.328
+   ],
+   "rebuilds": [
+    0,
+    1
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 7,
+     "dmg": 13665,
+     "heal": 9935
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 6,
+     "d": 7,
+     "dmg": 16076,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 24663,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 6,
+     "d": 3,
+     "dmg": 19881,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 6,
+     "d": 7,
+     "dmg": 18365,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 22192,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 911685,
+   "west": [
+    "loom",
+    "harrow",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 718.8,
+   "towerDown": [
+    319.2,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 319.2,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    16,
+    8
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 197.5,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 6,
+     "d": 2,
+     "dmg": 16857,
+     "heal": 15745
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 4,
+     "d": 5,
+     "dmg": 20688,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 1,
+     "dmg": 31159,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 15935,
+     "heal": 13331
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 11,
+     "dmg": 20318,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 30115,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 919604,
+   "west": [
+    "loom",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 703.9,
+   "towerDown": [
+    325.5,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 325.5,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    2,
+    2
+   ],
+   "kills": [
+    11,
+    15
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 193.6,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 15837,
+     "heal": 12912
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 3,
+     "d": 7,
+     "dmg": 21751,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 4,
+     "d": 4,
+     "dmg": 30598,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 7,
+     "d": 4,
+     "dmg": 26286,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 1,
+     "k": 4,
+     "d": 4,
+     "dmg": 22054,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 4,
+     "d": 3,
+     "dmg": 14445,
+     "heal": 13898
+    }
+   ]
+  },
+  {
+   "seed": 927523,
+   "west": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "east": [
+    "loom",
+    "cairn",
+    "tessel"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 753.9,
+   "towerDown": [
+    548.4,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 548.4,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    18,
+    12
+   ],
+   "firstFightTeam": 0,
+   "firstFightTime": 50.46666666666667,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    0,
+    0
+   ],
+   "players": [
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 8,
+     "d": 3,
+     "dmg": 15825,
+     "heal": 13342
+    },
+    {
+     "hero": "cairn",
+     "team": 0,
+     "k": 2,
+     "d": 4,
+     "dmg": 28927,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 8,
+     "d": 5,
+     "dmg": 31274,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 3,
+     "dmg": 16215,
+     "heal": 11731
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 4,
+     "d": 13,
+     "dmg": 25047,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 6,
+     "d": 2,
+     "dmg": 29337,
+     "heal": 0
+    }
+   ]
+  },
+  {
+   "seed": 935442,
+   "west": [
+    "tessel",
+    "harrow",
+    "wisp"
+   ],
+   "east": [
+    "tessel",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 595.9,
+   "towerDown": [
+    167.9,
+    null
+   ],
+   "firstTowerTeam": 1,
+   "firstTowerTime": 167.9,
+   "secondTowerTime": null,
+   "firstTowerTakerWon": true,
+   "relay": [
+    1,
+    3
+   ],
+   "kills": [
+    18,
+    20
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 50.2,
+   "coreHpAtEnd": [
+    0,
+    1
+   ],
+   "rebuilds": [
+    1,
+    0
+   ],
+   "players": [
+    {
+     "hero": "tessel",
+     "team": 0,
+     "k": 4,
+     "d": 6,
+     "dmg": 22631,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 5,
+     "d": 10,
+     "dmg": 17057,
+     "heal": 0
+    },
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 9,
+     "d": 4,
+     "dmg": 23156,
+     "heal": 0
+    },
+    {
+     "hero": "tessel",
+     "team": 1,
+     "k": 7,
+     "d": 3,
+     "dmg": 21760,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 8,
+     "d": 7,
+     "dmg": 17622,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 5,
+     "d": 8,
+     "dmg": 13212,
+     "heal": 8531
+    }
+   ]
+  },
+  {
+   "seed": 943361,
+   "west": [
+    "wisp",
+    "harrow",
+    "loom"
+   ],
+   "east": [
+    "wisp",
+    "cairn",
+    "loom"
+   ],
+   "winner": 1,
+   "reason": "core",
+   "duration": 691,
+   "towerDown": [
+    341.1,
+    328.7
+   ],
+   "firstTowerTeam": 0,
+   "firstTowerTime": 328.7,
+   "secondTowerTime": 341.1,
+   "firstTowerTakerWon": false,
+   "relay": [
+    4,
+    2
+   ],
+   "kills": [
+    7,
+    16
+   ],
+   "firstFightTeam": 1,
+   "firstFightTime": 68.5,
+   "coreHpAtEnd": [
+    0,
+    0.727
+   ],
+   "rebuilds": [
+    1,
+    1
+   ],
+   "players": [
+    {
+     "hero": "wisp",
+     "team": 0,
+     "k": 3,
+     "d": 1,
+     "dmg": 30718,
+     "heal": 0
+    },
+    {
+     "hero": "harrow",
+     "team": 0,
+     "k": 2,
+     "d": 12,
+     "dmg": 18829,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 0,
+     "k": 2,
+     "d": 3,
+     "dmg": 15000,
+     "heal": 9875
+    },
+    {
+     "hero": "wisp",
+     "team": 1,
+     "k": 4,
+     "d": 1,
+     "dmg": 27724,
+     "heal": 0
+    },
+    {
+     "hero": "cairn",
+     "team": 1,
+     "k": 10,
+     "d": 4,
+     "dmg": 24954,
+     "heal": 0
+    },
+    {
+     "hero": "loom",
+     "team": 1,
+     "k": 2,
+     "d": 2,
+     "dmg": 13215,
+     "heal": 10621
+    }
+   ]
+  }
+ ]
+}

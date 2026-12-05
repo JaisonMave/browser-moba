@@ -1,0 +1,697 @@
+:root {
+  --west: #39c5d6;
+  --east: #f2883a;
+  --ink: #e9eef5;
+  --muted: #8c99a8;
+  --panel: rgba(14, 19, 27, 0.92);
+  --line: #2c3746;
+  --accent: #ffd166;
+  --danger: #ff5d73;
+  --heal: #6ee7a0;
+  --s: 1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #07090d;
+  color: var(--ink);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+}
+
+#game canvas {
+  display: block;
+  cursor: crosshair;
+}
+
+#game #overlay {
+  pointer-events: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ------------------------------------------------------------------ screens */
+#screens {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.screen {
+  pointer-events: auto;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 28px 34px;
+  min-width: 420px;
+  max-width: min(920px, 94vw);
+  max-height: 92vh;
+  overflow: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.screen h1 {
+  margin: 0 0 4px;
+  font-size: 44px;
+  letter-spacing: 2px;
+}
+
+.screen h1 .w {
+  color: var(--west);
+}
+.screen h1 .e {
+  color: var(--east);
+}
+
+.screen h2 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.sub {
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  background: #1d2734;
+  border: 1px solid #3a4a5e;
+  border-radius: 8px;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #273446;
+  border-color: #59708c;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+button.primary {
+  background: #1f5d66;
+  border-color: var(--west);
+}
+
+button.primary:hover:not(:disabled) {
+  background: #267480;
+}
+
+button.big {
+  font-size: 18px;
+  padding: 14px 20px;
+  text-align: left;
+}
+
+button.big small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+input[type='text'] {
+  font: inherit;
+  color: var(--ink);
+  background: #0e141c;
+  border: 1px solid #3a4a5e;
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 180px;
+}
+
+input.code {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  width: 110px;
+  font-weight: 700;
+}
+
+.err {
+  color: var(--danger);
+  min-height: 1.2em;
+}
+
+.hero-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.screen[data-screen='select'] {
+  max-width: min(1180px, 96vw);
+}
+
+.hero-card img {
+  display: block;
+  margin: 0 auto;
+  width: 120px;
+  height: 93px;
+}
+
+.hero-card .blurb {
+  font-size: 12px;
+  color: #c3cdd9;
+  margin: 6px 0 0;
+}
+
+.hero-card .counter {
+  font-size: 12px;
+  color: #ffb3bf;
+  margin: 6px 0 0;
+}
+
+.opts {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 14px;
+}
+
+.opts select {
+  font: inherit;
+  color: var(--ink);
+  background: #0e141c;
+  border: 1px solid #3a4a5e;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.seat select {
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  background: #0e141c;
+  border: 1px solid #3a4a5e;
+  border-radius: 6px;
+  padding: 3px 6px;
+}
+
+.hero-card {
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  background: #121a24;
+}
+
+.hero-card.sel {
+  border-color: var(--accent);
+  background: #1b2533;
+}
+
+.hero-card h3 {
+  margin: 4px 0;
+}
+
+.hero-card .role {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hero-card ul {
+  padding-left: 16px;
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  color: #c3cdd9;
+}
+
+.hero-card canvas {
+  display: block;
+  margin: 0 auto;
+}
+
+/* lobby */
+.teams {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.team h3 {
+  margin: 0 0 8px;
+}
+
+.team.w h3 {
+  color: var(--west);
+}
+.team.e h3 {
+  color: var(--east);
+}
+
+.seat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #111823;
+  cursor: pointer;
+}
+
+.seat.mine {
+  border-color: var(--accent);
+}
+
+.seat.taken {
+  cursor: default;
+}
+
+.seat .hero {
+  font-weight: 700;
+}
+
+.seat .who {
+  color: var(--muted);
+}
+
+.seat .who.human {
+  color: var(--ink);
+}
+
+.code-big {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: 8px;
+  color: var(--accent);
+}
+
+table.stats {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+table.stats th,
+table.stats td {
+  text-align: left;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+table.stats tr.t0 td:first-child {
+  border-left: 3px solid var(--west);
+}
+
+table.stats tr.t1 td:first-child {
+  border-left: 3px solid var(--east);
+}
+
+.banner {
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.banner.win {
+  color: var(--accent);
+}
+.banner.lose {
+  color: var(--danger);
+}
+.banner.draw {
+  color: var(--muted);
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 16px;
+  font-size: 14px;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 26px;
+  text-align: center;
+  padding: 2px 7px;
+  border: 1px solid #4a5a70;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  background: #18212d;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* ------------------------------------------------------------------ HUD */
+#hud {
+  position: fixed;
+  pointer-events: none;
+  font-size: calc(14px * var(--s));
+}
+
+#hud .top {
+  position: absolute;
+  top: calc(8px * var(--s));
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: rgba(8, 12, 18, 0.78);
+  border: 1px solid var(--line);
+  border-radius: calc(10px * var(--s));
+  padding: calc(6px * var(--s)) calc(14px * var(--s));
+}
+
+#hud .cores {
+  display: flex;
+  align-items: center;
+  gap: calc(12px * var(--s));
+}
+
+#hud .corebar {
+  width: calc(170px * var(--s));
+  height: calc(14px * var(--s));
+  background: #1a222d;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #344255;
+}
+
+#hud .corebar > i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+
+#hud .corebar.w > i {
+  background: var(--west);
+}
+#hud .corebar.e > i {
+  background: var(--east);
+  left: auto;
+  right: 0;
+}
+
+#hud .corelabel {
+  font-weight: 700;
+  font-size: calc(12px * var(--s));
+  min-width: calc(80px * var(--s));
+}
+
+#hud .clock {
+  font-size: calc(24px * var(--s));
+  font-weight: 800;
+  min-width: calc(70px * var(--s));
+  font-variant-numeric: tabular-nums;
+}
+
+#hud .towers,
+#hud .objective {
+  font-size: calc(12px * var(--s));
+  color: #c7d1dd;
+  margin-top: calc(3px * var(--s));
+}
+
+#hud .objective b {
+  color: var(--accent);
+}
+
+#hud .bottom {
+  position: absolute;
+  bottom: calc(10px * var(--s));
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(8, 12, 18, 0.82);
+  border: 1px solid var(--line);
+  border-radius: calc(12px * var(--s));
+  padding: calc(8px * var(--s)) calc(12px * var(--s));
+  text-align: center;
+}
+
+#hud .hpbar {
+  height: calc(16px * var(--s));
+  background: #1a222d;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: calc(8px * var(--s));
+  border: 1px solid #344255;
+}
+
+#hud .hpbar .hp {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: #4cd07d;
+}
+
+#hud .hpbar .sh {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(45deg, #e8eef6, #e8eef6 4px, #b8c4d2 4px, #b8c4d2 8px);
+}
+
+#hud .hpbar span {
+  position: relative;
+  font-size: calc(11px * var(--s));
+  font-weight: 700;
+  line-height: calc(16px * var(--s));
+  text-shadow: 0 1px 2px #000;
+}
+
+#hud .slots {
+  display: flex;
+  gap: calc(8px * var(--s));
+}
+
+#hud .slot {
+  width: calc(64px * var(--s));
+  height: calc(64px * var(--s));
+  border: 2px solid #3a4a5e;
+  border-radius: calc(8px * var(--s));
+  background: #141c27;
+  position: relative;
+  overflow: hidden;
+}
+
+#hud .slot.ready {
+  border-color: #8fb6d9;
+}
+
+#hud .slot .key {
+  position: absolute;
+  top: 2px;
+  left: 4px;
+  font-weight: 800;
+  font-size: calc(12px * var(--s));
+  color: var(--accent);
+  z-index: 2;
+}
+
+#hud .slot .nm {
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  right: 0;
+  font-size: calc(10.5px * var(--s));
+  z-index: 2;
+}
+
+#hud .slot .cd {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.62);
+  transform-origin: bottom;
+  z-index: 1;
+}
+
+#hud .slot .num {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(20px * var(--s));
+  font-weight: 800;
+  z-index: 3;
+}
+
+#hud .slot .ico {
+  position: absolute;
+  inset: calc(12px * var(--s)) calc(14px * var(--s)) calc(18px * var(--s));
+  opacity: 0.85;
+}
+
+#hud .slot.up {
+  box-shadow: 0 0 0 2px var(--accent) inset;
+}
+
+#hud .death {
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: calc(30px * var(--s));
+  font-weight: 800;
+  text-align: center;
+  background: rgba(40, 8, 14, 0.7);
+  border: 1px solid #6a2333;
+  border-radius: 12px;
+  padding: calc(10px * var(--s)) calc(24px * var(--s));
+}
+
+#hud .death small {
+  display: block;
+  font-size: calc(14px * var(--s));
+  font-weight: 400;
+  color: #d9c2c7;
+}
+
+#hud .upgrade {
+  position: absolute;
+  bottom: calc(132px * var(--s));
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(30, 24, 8, 0.9);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: calc(8px * var(--s)) calc(12px * var(--s));
+  pointer-events: auto;
+  text-align: center;
+  white-space: nowrap;
+}
+
+#hud .upgrade button {
+  font-size: calc(13px * var(--s));
+  padding: calc(6px * var(--s)) calc(10px * var(--s));
+  margin: calc(4px * var(--s));
+}
+
+#hud .corner {
+  position: absolute;
+  top: calc(8px * var(--s));
+  left: calc(10px * var(--s));
+  font-size: calc(12px * var(--s));
+  color: #c7d1dd;
+  background: rgba(8, 12, 18, 0.7);
+  border-radius: 8px;
+  padding: calc(5px * var(--s)) calc(10px * var(--s));
+  pointer-events: auto;
+}
+
+#hud .corner button {
+  font-size: calc(11px * var(--s));
+  padding: calc(3px * var(--s)) calc(8px * var(--s));
+  margin-left: 6px;
+}
+
+#hud .feed {
+  position: absolute;
+  top: calc(8px * var(--s));
+  right: calc(10px * var(--s));
+  font-size: calc(12px * var(--s));
+  text-align: right;
+}
+
+#hud .feed div {
+  background: rgba(8, 12, 18, 0.72);
+  border-radius: 6px;
+  padding: calc(3px * var(--s)) calc(8px * var(--s));
+  margin-bottom: 4px;
+}
+
+#hud .banner-mid {
+  position: absolute;
+  /* In the empty band over the south chasm, so it never covers the lane or the relay. */
+  top: 76%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: calc(26px * var(--s));
+  font-weight: 800;
+  color: var(--accent);
+  text-shadow: 0 2px 8px #000;
+  white-space: nowrap;
+}
+
+#hud .net {
+  color: var(--muted);
+}
+
+#hud .threat {
+  position: absolute;
+  bottom: calc(150px * var(--s));
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(70, 10, 22, 0.86);
+  border: 2px solid var(--danger);
+  border-radius: 999px;
+  padding: calc(5px * var(--s)) calc(16px * var(--s));
+  font-size: calc(15px * var(--s));
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+#hud .threat b {
+  color: #ffb3bf;
+}
+
+#hud .comeback {
+  position: absolute;
+  top: calc(92px * var(--s));
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(8, 20, 30, 0.85);
+  border: 1px solid var(--west);
+  border-radius: 10px;
+  padding: calc(5px * var(--s)) calc(14px * var(--s));
+  font-size: calc(13px * var(--s));
+  text-align: center;
+  max-width: 70%;
+}
+
+#hud .comeback b {
+  color: var(--accent);
+}
+
+.overlay-controls {
+  pointer-events: auto;
+}
